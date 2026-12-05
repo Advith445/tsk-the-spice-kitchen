@@ -697,6 +697,11 @@ html.nav-hidden .menu__bar { top: calc(12px + env(safe-area-inset-top, 0px)); }
 .inside__grid .g2 { grid-column: 6 / span 7; aspect-ratio: 3 / 2; margin-top: 12vh; }
 .inside__grid .g3 { grid-column: 2 / span 6; aspect-ratio: 3 / 2; margin-top: -6vh; }
 .inside__grid .g4 { grid-column: 8 / span 5; aspect-ratio: 1 / 1; margin-top: 6vh; }
+.inside__grid .g5 { grid-column: 1 / span 3; aspect-ratio: 3 / 4; margin-top: 8vh; }
+.inside__grid .g6 { grid-column: 4 / span 3; aspect-ratio: 3 / 4; margin-top: 14vh; }
+.inside__grid .g7 { grid-column: 7 / span 3; aspect-ratio: 3 / 4; margin-top: 4vh; }
+.inside__grid .g8 { grid-column: 10 / span 3; aspect-ratio: 3 / 4; margin-top: 10vh; }
+.inside__grid .g8 img { object-position: 50% 40%; }
 .facts { margin-top: clamp(56px, 7vw, 90px); display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
 .facts li { display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px 9px; border-radius: 999px; border: 1px solid rgba(247, 240, 228, .18); color: rgba(247, 240, 228, .9); font-size: .95rem; }
 .facts .ico { color: var(--pasupu); }
@@ -815,6 +820,12 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
 .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: saturate(.85) sepia(.12); }
 .map__cta { position: absolute; left: 14px; bottom: 14px; }
 .near { margin-top: 26px; color: var(--ink-2); font-size: .98rem; max-width: 60rem; }
+.look { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.look figure { position: relative; margin: 0; border-radius: var(--r-md); overflow: hidden; aspect-ratio: 3 / 2; background: #ddd5ca; }
+.look img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.look figure + figure img { object-position: 50% 20%; }
+.look figcaption { position: absolute; left: 14px; right: 14px; bottom: 14px; font-size: .95rem; line-height: 1.4; color: #f7f0e4; }
+.look figcaption span { display: inline-block; padding: 7px 13px 6px; border-radius: 12px; background: rgba(36, 10, 7, .66); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 
 /* ───────────── faq ───────────── */
 .faq { background: var(--rayi); color: var(--ink); color-scheme: light; padding-block: 0 clamp(90px, 11vw, 150px); }
@@ -985,8 +996,8 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
   .inside__ctas .btn { flex: 1 1 auto; }
   .inside__hero { height: 62svh; }
   .inside__grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .inside__grid .g1, .inside__grid .g2, .inside__grid .g3, .inside__grid .g4 { grid-column: auto; margin-top: 0; aspect-ratio: 4 / 5; }
-  .inside__grid .g2 { margin-top: 40px; } .inside__grid .g4 { margin-top: 40px; }
+  .inside__grid .g1, .inside__grid .g2, .inside__grid .g3, .inside__grid .g4, .inside__grid .g5, .inside__grid .g6, .inside__grid .g7, .inside__grid .g8 { grid-column: auto; margin-top: 0; aspect-ratio: 4 / 5; }
+  .inside__grid .g2 { margin-top: 40px; } .inside__grid .g4 { margin-top: 40px; } .inside__grid .g6 { margin-top: 40px; } .inside__grid .g8 { margin-top: 40px; }
   .inside__grid figcaption { left: 8px; right: 8px; bottom: 8px; font-size: .82rem; }
   .book__grid { grid-template-columns: 1fr; }
   .book__intro { position: relative; top: 0; }
@@ -1000,6 +1011,8 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
   .cater__img { min-height: 240px; }
   .visit__grid { grid-template-columns: 1fr; }
   .map { min-height: 340px; }
+  .look { grid-template-columns: 1fr; gap: 10px; }
+  .look figcaption { left: 8px; right: 8px; bottom: 8px; font-size: .82rem; }
   .faq__grid { grid-template-columns: 1fr; gap: 10px; }
   .faq h2 { position: static; }
   .modal { display: flex; flex-direction: column; top: auto; bottom: 0; left: 0; width: 100%; max-height: 92svh; border-radius: 26px 26px 0 0; transform: translateY(100%); }
@@ -1091,7 +1104,7 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
 }
 
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "TSK – The Spice Kitchen, Kokapet", "image": "https://lh3.googleusercontent.com/d/1rHE_QejESsnPIUgB8b13yVacErJMbpQc=w1200", "url": "https://tskthespicekitchenkokapet.in/", "telephone": "+91 99490 51777", "servesCuisine": ["Andhra", "Telangana", "Hyderabadi", "Biryani", "Indo-Chinese", "North Indian"], "priceRange": "₹₹", "acceptsReservations": true, "hasMenu": "https://tskthespicekitchenkokapet.in/menu/", "potentialAction": {"@type": "OrderAction", "target": "https://ownly.food/app/brand/BR443647"}, "address": {"@type": "PostalAddress", "streetAddress": "Ground Floor, Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road", "addressLocality": "Kokapet, Hyderabad", "addressRegion": "Telangana", "postalCode": "500075", "addressCountry": "IN"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "23:00"}], "sameAs": ["https://www.instagram.com/thespicekitchen.kokapet/", "https://www.swiggy.com/city/hyderabad/tsk-the-spice-kitchen-gandipet-road-kokapet-rest1292426", "https://www.zomato.com/hyderabad/tsk-the-spice-kitchen-gandipet", "https://www.eazydiner.com/hyderabad/tsk-the-spice-kitchen-kokapet-kokapet-hyderabad-712659"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "TSK – The Spice Kitchen, Kokapet", "image": ["https://lh3.googleusercontent.com/d/1rHE_QejESsnPIUgB8b13yVacErJMbpQc=w1200", "https://tskthespicekitchenkokapet.in/assets/tsk-main-hall-880.webp", "https://tskthespicekitchenkokapet.in/assets/tsk-mural-booth-880.webp", "https://tskthespicekitchenkokapet.in/assets/tsk-storefront-880.webp"], "url": "https://tskthespicekitchenkokapet.in/", "telephone": "+91 99490 51777", "servesCuisine": ["Andhra", "Telangana", "Hyderabadi", "Biryani", "Indo-Chinese", "North Indian"], "priceRange": "₹₹", "acceptsReservations": true, "hasMenu": "https://tskthespicekitchenkokapet.in/menu/", "potentialAction": {"@type": "OrderAction", "target": "https://ownly.food/app/brand/BR443647"}, "address": {"@type": "PostalAddress", "streetAddress": "Ground Floor, Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road", "addressLocality": "Kokapet, Hyderabad", "addressRegion": "Telangana", "postalCode": "500075", "addressCountry": "IN"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "23:00"}], "sameAs": ["https://www.instagram.com/thespicekitchen.kokapet/", "https://www.swiggy.com/city/hyderabad/tsk-the-spice-kitchen-gandipet-road-kokapet-rest1292426", "https://www.zomato.com/hyderabad/tsk-the-spice-kitchen-gandipet", "https://www.eazydiner.com/hyderabad/tsk-the-spice-kitchen-kokapet-kokapet-hyderabad-712659"]}</script>
 <!-- DIWALI 2026 styles (section #diwali-preorders) -->
 
 
@@ -1407,6 +1420,10 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
       <figure class="g2" data-par="8"><img src="https://lh3.googleusercontent.com/d/1A5C6SGYGoyz_tDpssHIwo_QkCPKH9TIr=w1200-rw" alt="The garden room, painted with banana leaves and flamingos, with copper pendant lights" loading="lazy" decoding="async"><figcaption><span>The garden room, good for groups</span></figcaption></figure>
       <figure class="g3" data-par="-4"><img src="https://lh3.googleusercontent.com/d/1Ito3HqME_YqFIEBzr9GhWgZSyLBa68CC=w1200-rw" alt="A corner booth in the garden room under warm pendant lights" loading="lazy" decoding="async"><figcaption><span>Warm light for long dinners</span></figcaption></figure>
       <figure class="g4" data-par="10"><img src="https://lh3.googleusercontent.com/d/1WU1IQ4eXcgJENJobAVibl9vm4I73d-UG=w1000-rw" alt="A cricket match playing on the screen in the garden room" loading="lazy" decoding="async"><figcaption><span>Private dining room, with a screen on request</span></figcaption></figure>
+      <figure class="g5" data-par="-5"><img src="assets/tsk-main-hall-880.webp" srcset="assets/tsk-main-hall-480.webp 480w, assets/tsk-main-hall-880.webp 880w" sizes="(max-width: 860px) 50vw, 25vw" width="880" height="1587" alt="The main hall: marble-top tables, grey chairs and leather booths under a coffered ceiling" loading="lazy" decoding="async"><figcaption><span>The main hall</span></figcaption></figure>
+      <figure class="g6" data-par="7"><img src="assets/tsk-mural-booth-880.webp" srcset="assets/tsk-mural-booth-480.webp 480w, assets/tsk-mural-booth-880.webp 880w" sizes="(max-width: 860px) 50vw, 25vw" width="880" height="1173" alt="A booth beneath two arched TSK murals, one of palm-lined backwaters and one of a Telugu feast" loading="lazy" decoding="async"><figcaption><span>Booths under the arched murals</span></figcaption></figure>
+      <figure class="g7" data-par="-3"><img src="assets/tsk-pendant-880.webp" srcset="assets/tsk-pendant-480.webp 480w, assets/tsk-pendant-880.webp 880w" sizes="(max-width: 860px) 50vw, 25vw" width="880" height="1587" alt="A wooden slatted pendant lamp glowing warm over the garden room" loading="lazy" decoding="async"><figcaption><span>Wooden lamps in the garden room</span></figcaption></figure>
+      <figure class="g8" data-par="6"><img src="assets/tsk-team-880.webp" srcset="assets/tsk-team-480.webp 480w, assets/tsk-team-880.webp 880w" sizes="(max-width: 860px) 50vw, 25vw" width="880" height="1580" alt="The TSK kitchen and service team standing together in the dining room" loading="lazy" decoding="async"><figcaption><span>Our team at TSK Kokapet</span></figcaption></figure>
     </div>
     <ul class="facts" aria-label="Facilities">
       <li><svg class="ico"><use href="#i-snow"/></svg>Air-conditioned</li>
@@ -1553,6 +1570,10 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
         <div class="map__pin"><span class="logo"></span><b>TSK – The Spice Kitchen</b></div>
         <iframe title="Map showing TSK – The Spice Kitchen on Gandipet Main Road, Kokapet" referrerpolicy="no-referrer-when-downgrade" data-src="https://maps.google.com/maps?q=TSK%20The%20Spice%20Kitchen%2C%20Raichandani%20Business%20Bay%2C%20Gandipet%20Main%20Road%2C%20Kokapet&amp;z=16&amp;output=embed"></iframe>
       </div>
+    </div>
+    <div class="look">
+      <figure><img src="assets/tsk-storefront-880.webp" srcset="assets/tsk-storefront-480.webp 480w, assets/tsk-storefront-880.webp 880w" sizes="(max-width: 860px) 50vw, 45vw" width="880" height="1577" alt="TSK's shopfront in the Raichandani Business Bay corridor: a lit 'The Spice Kitchen' sign above glass doors and a painted village mural" loading="lazy" decoding="async"><figcaption><span>Look for the lit sign in the Raichandani Business Bay corridor</span></figcaption></figure>
+      <figure><img src="assets/tsk-mural-front-880.webp" srcset="assets/tsk-mural-front-480.webp 480w, assets/tsk-mural-front-880.webp 880w" sizes="(max-width: 860px) 50vw, 45vw" width="880" height="1556" alt="The long village mural of a bullock cart and farmers along TSK's frontage, under the 'Spice Kitchen' fascia" loading="lazy" decoding="async"><figcaption><span>Our village mural, Shop No. 9 &amp; 10, ground floor</span></figcaption></figure>
     </div>
     <p class="near">Minutes from Narsingi, Neopolis, Kokapet SEZ and the Financial District. Guests come to us from Gandipet, Nanakramguda, Manikonda and Tellapur.</p>
   </div>
