@@ -1,7 +1,7 @@
 ---
-title: "Small-Group Catering in Hyderabad: Planning for 8-20 Guests"
+title: "Small-Group Catering in Hyderabad: Planning for 8-50 Guests"
 description: >-
-  Planning catering for 8-20 guests in Hyderabad? See what to share with TSK
+  Planning catering for 8-50 guests in Hyderabad? See what to share with TSK
   Kokapet about your date, menu, guest count and event location.
 date: 2026-12-07
 cover: /blog/media/small-group-catering-poster.png
@@ -12,7 +12,7 @@ published: true
 ---
 <p style="font-size:14px;color:#6a5450;">We offer catering across Hyderabad for events and parties.</p>
 
-<p><strong>Planning catering for 8-20 guests in Hyderabad?</strong> When you're planning a house gathering, pooja, birthday or office meal for 8-20 people, it helps to start with a few details: your event date, serving time, guest count, location and the kind of meal you have in mind. At <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK The Spice Kitchen</strong></a> in Kokapet, our catering minimum is eight people. Send us those details and we'll discuss the menu, quantity, price and arrangements for your order.</p>
+<p><strong>Planning catering for 8-50 guests in Hyderabad?</strong> When you're planning a house gathering, pooja, birthday or office meal for 8-50 people, it helps to start with a few details: your event date, serving time, guest count, location and the kind of meal you have in mind. At <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK The Spice Kitchen</strong></a> in Kokapet, our catering minimum is eight people. Send us those details and we'll discuss the menu, quantity, price and arrangements for your order.</p>
 
 <p>We accept catering enquiries one day before an event, though three days' notice is preferred. Availability, dishes and arrangements depend on the date and order, so please wait for our team to confirm the details before making a final plan.</p>
 
@@ -22,7 +22,7 @@ published: true
 
 <p>These details help our team discuss suitable choices and quantities with you. A restaurant menu or dish-size label does not set a catering portion, so ask us to confirm the quantities and total for your group.</p>
 
-<p style="padding:16px 19px;background:#fffaf1;border-left:3px solid #b38a48;border-radius:0 8px 8px 0;font-size:15px;color:#76685b;">This guide focuses on groups of 8-20. Planning for a larger gathering? Read our <a href="https://tskthespicekitchenkokapet.in/blog/catering-in-kokapet/">wider Hyderabad catering guide</a> for more event-planning details.</p>
+<p style="padding:16px 19px;background:#fffaf1;border-left:3px solid #b38a48;border-radius:0 8px 8px 0;font-size:15px;color:#76685b;">This guide focuses on groups of 8-50. Planning for a larger gathering? Read our <a href="https://tskthespicekitchenkokapet.in/blog/catering-in-kokapet/">wider Hyderabad catering guide</a> for more event-planning details.</p>
 
 <h2>Choose a meal direction, then confirm the dishes</h2>
 
@@ -61,7 +61,7 @@ published: true
 
 <section style="background:#f4ead8;border:1px solid #d9c39c;border-left:4px solid #b38a48;border-radius:12px;padding:24px;margin:32px 0;">
 <h2>Ask <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK</strong></a> about your event</h2>
-<p>Planning a gathering for 8-20 people? <a href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20to%20ask%20about%20catering.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A%0ADelivery%2Fsetup%2Fequipment%2Fstaff%20requirements%3A">Message our team on WhatsApp</a> with your date, guest count and location. The message is a template that you can review and send; it does not place an order.</p>
+<p>Planning a gathering for 8-50 people? <a href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20to%20ask%20about%20catering.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A%0ADelivery%2Fsetup%2Fequipment%2Fstaff%20requirements%3A">Message our team on WhatsApp</a> with your date, guest count and location. The message is a template that you can review and send; it does not place an order.</p>
 <p>Prefer to call? Reach us at <a href="tel:+919949051777">+91 99490 51777</a>. Our team will confirm availability and the final quote with you.</p>
 </section>
 
@@ -80,7 +80,7 @@ published: true
 <p>Quick answers about small-group catering, buffet arrangements and requesting a quote.</p>
 
 <h3>Does <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK</strong></a> do catering for small groups?</h3>
-<p>Yes. Our catering enquiries start at eight people, so you can ask us about a group of 8-20. Share your event date, serving time, guest count and full location so we can confirm availability and discuss an order.</p>
+<p>Yes. Our catering enquiries start at eight people, so you can ask us about a group of 8-50. Share your event date, serving time, guest count and full location so we can confirm availability and discuss an order.</p>
 
 <h3>Can I get food for 20 people near me?</h3>
 <p>If you're in Hyderabad, you can enquire with <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK The Spice Kitchen</strong></a> in Kokapet about food for a group of 20. We discuss catering requests across Hyderabad, but send us your exact location and serving time so we can confirm delivery availability and any location-related charges. For a regular meal instead of event catering, open our Kokapet outlet on <a href="https://www.swiggy.com/city/hyderabad/tsk-the-spice-kitchen-gandipet-road-kokapet-rest1292426">Swiggy</a> and enter your address to check delivery options.</p>
@@ -92,7 +92,7 @@ published: true
 <p>Send your date, serving time, guest count, event location and food preferences on <a href="https://wa.me/919398693051">WhatsApp</a>, or <a href="tel:+919949051777">call +91 99490 51777</a>. We will discuss the menu and arrangements and confirm the quote with you.</p>
 
 <h3>What is <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK</strong></a>'s minimum catering order?</h3>
-<p>Our catering minimum is eight people. For a group of 8-20, send us your date, serving time, guest count and location so we can discuss availability and the order details.</p>
+<p>Our catering minimum is eight people. For a group of 8-50, send us your date, serving time, guest count and location so we can discuss availability and the order details.</p>
 
 <h3>How far in advance should I order?</h3>
 <p>We accept catering enquiries one day before an event, but three days' notice is preferred. Contact us with your event details so we can confirm whether we can accommodate your date.</p>
