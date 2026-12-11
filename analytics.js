@@ -3,11 +3,14 @@
   'use strict';
   if (document.getElementById('tsk-cookie-notice')) return;
   const ID = 'G-HLX4G8BV7E';
-  const CHOICE = 'tsk_cookie_choice_v1';
-  const DISMISSED = 'tsk_cookie_dismissed_v1';
+  const CHOICE = 'tsk_cookie_choice_v2';
+  const DISMISSED = 'tsk_cookie_dismissed_v2';
+  const OAI_PIXEL_ID = 'Vtif7QkYj3i4avkR29x66p';
   const production = location.hostname === 'tskthespicekitchenkokapet.in';
   let enabled = false;
   let loaded = false;
+  let pixelLoaded = false;
+  let pixelPageViewed = false;
   const read = (store, key) => { try { return store.getItem(key); } catch (_) { return null; } };
   const save = (store, key, value) => { try { store.setItem(key, value); } catch (_) { /* Optional storage unavailable. */ } };
   function cleanLocation() {
@@ -24,9 +27,41 @@
       return /^https?:$/.test(url.protocol) && url.origin !== location.origin ? url.origin + '/' : '';
     } catch (_) { return ''; }
   }
+  function activatePixel() {
+    if (!production) return;
+    if (!pixelLoaded) {
+      if (typeof window.oaiq !== 'function') {
+        const q = function () { q.q.push(arguments); };
+        q.q = [];
+        window.oaiq = q;
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://bzrcdn.openai.com/sdk/oaiq.min.js';
+        document.head.appendChild(tag);
+      }
+      window.oaiq('consent', false);
+      window.oaiq('init', { pixelId: OAI_PIXEL_ID });
+      pixelLoaded = true;
+    }
+    window.oaiq('consent', true);
+    if (!pixelPageViewed) {
+      window.oaiq('measure', 'page_viewed', { type: 'contents' });
+      pixelPageViewed = true;
+    }
+  }
+  function measureOpenAICateringClick() {
+    if (!enabled || !production || typeof window.oaiq !== 'function') return;
+    window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'catering_whatsapp_click' });
+  }
   function activate() {
     enabled = true;
-    if (!production || loaded) return;
+    if (!production) return;
+    if (loaded) {
+      window['ga-disable-' + ID] = false;
+      window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      activatePixel();
+      return;
+    }
     loaded = true;
     window['ga-disable-' + ID] = false;
     window.dataLayer = window.dataLayer || [];
@@ -49,6 +84,7 @@
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     document.head.appendChild(tag);
+    activatePixel();
   }
   function measure(name, placement, platform) {
     if (!enabled || !production || typeof window.gtag !== 'function') return;
@@ -61,7 +97,7 @@
   const notice = document.createElement('aside');
   notice.id = 'tsk-cookie-notice';
   notice.setAttribute('aria-label', 'Optional cookies');
-  notice.innerHTML = '<button class="tsk-cookie-close" type="button" aria-label="Dismiss cookie notice">×</button><p>We use optional cookies to understand visits and improve our website. <a href="/privacy.html">Privacy details</a></p><button class="tsk-cookie-choice" type="button" data-cookie-choice="granted">Allow cookies</button><button class="tsk-cookie-choice tsk-cookie-decline" type="button" data-cookie-choice="denied">No thanks</button>';
+  notice.innerHTML = '<button class="tsk-cookie-close" type="button" aria-label="Dismiss cookie notice">×</button><p>We use optional analytics to understand visits and button clicks, and the OpenAI Pixel to measure ChatGPT Ads activity. OpenAI may receive securely hashed contact details from supported forms to help match ad conversions. <a href="/privacy.html">Privacy details</a></p><button class="tsk-cookie-choice" type="button" data-cookie-choice="granted">Allow cookies</button><button class="tsk-cookie-choice tsk-cookie-decline" type="button" data-cookie-choice="denied">No thanks</button>';
   const style = document.createElement('style');
   style.textContent = '#tsk-cookie-notice{position:fixed;z-index:9999;bottom:80px;left:12px;right:12px;box-sizing:content-box;max-width:330px;background:#fffaf2;color:#2a1512;border:1px solid #dfd3c1;border-radius:10px;padding:12px 14px;font:13px/1.45 system-ui;box-shadow:0 3px 14px #0001;text-align:left}#tsk-cookie-notice[hidden]{display:none!important}#tsk-cookie-notice p{margin:0 20px 9px 0;font:inherit;color:inherit}#tsk-cookie-notice a{color:#5d1607;text-decoration:underline}#tsk-cookie-notice button{font:inherit;cursor:pointer;letter-spacing:normal;text-transform:none}#tsk-cookie-notice .tsk-cookie-choice{display:inline-block;min-height:38px;padding:7px 11px;border:1px solid #5d1607;border-radius:6px;background:#5d1607;color:#fff}#tsk-cookie-notice .tsk-cookie-decline{background:transparent;color:#5d1607;margin-left:6px}#tsk-cookie-notice .tsk-cookie-close{position:absolute;right:4px;top:2px;width:30px;height:30px;padding:0;border:0;background:none;color:#6c5b50;font-size:19px}#tsk-cookie-settings{font:inherit;font-size:13px;cursor:pointer;border:0;background:none;color:inherit;text-decoration:underline;padding:8px;letter-spacing:normal;text-transform:none}';
   document.head.appendChild(style);
@@ -95,6 +131,7 @@
       if (choice === 'granted') activate();
       else {
         enabled = false;
+        if (pixelLoaded && typeof window.oaiq === 'function') window.oaiq('consent', false);
         window['ga-disable-' + ID] = true;
         forgetCookies();
         if (loaded) { location.reload(); return; }
@@ -126,9 +163,10 @@
       // Article share links open WhatsApp too; they are not enquiries to TSK.
       const recipient = url.hostname === 'wa.me' ? url.pathname.replace(/^\/+|\/+$/g, '') : url.searchParams.get('phone');
       if (recipient !== '919398693051') return;
-      const cateringPage = location.pathname === '/blog/catering-in-kokapet/';
+      const cateringPage = ['/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname);
       const catering = link.closest('#catering,.catering,#catering-popup') || cateringPage;
       measure(link.id === 'bookSend' ? 'reservation_request_clicked' : catering ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
+      if (catering) measureOpenAICateringClick();
     } else if (['google.com', 'www.google.com', 'maps.google.com'].includes(url.hostname) && url.pathname.startsWith('/maps/dir')) {
       measure('directions_clicked', placement);
     } else {
