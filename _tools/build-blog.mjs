@@ -147,6 +147,33 @@ function videoHtml(v) {
     `<a class="bl-video__btn" href="${href}" target="_blank" rel="noopener"><span class="bl-video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>` +
     `<span class="bl-video__label">Watch the video<small>Plays from ${youtube ? 'YouTube' : 'Instagram'}</small></span></a></figure>`;
 }
+
+const REVIEW_SCRIPT = `<script>
+(() => {
+  const section = document.getElementById('tsk-catering-reviews');
+  if (!section) return;
+  const track = section.querySelector('.review-track');
+  const cards = [...track.children];
+  const prev = section.querySelector('.review-prev');
+  const next = section.querySelector('.review-next');
+  const status = section.querySelector('.review-status');
+  let index = 0;
+  const perView = () => innerWidth <= 560 ? 1 : innerWidth <= 800 ? 2 : 3;
+  function render() {
+    const count = perView(), max = Math.max(0, cards.length - count);
+    const gap = parseFloat(getComputedStyle(track).gap) || 0;
+    index = Math.min(index, max);
+    track.style.transform = 'translateX(-' + (index * (cards[0].getBoundingClientRect().width + gap)) + 'px)';
+    status.textContent = (index + 1) + '–' + Math.min(index + count, cards.length) + ' of ' + cards.length;
+    prev.disabled = index === 0; next.disabled = index >= max;
+  }
+  prev.addEventListener('click', () => { index = Math.max(0, index - perView()); render(); });
+  next.addEventListener('click', () => { index = Math.min(cards.length - perView(), index + perView()); render(); });
+  window.addEventListener('resize', render); render();
+})();
+</script>`;
+
+
 const VIDEO_SCRIPT = `<script>
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('.bl-video__btn');
@@ -347,7 +374,8 @@ ${custom ? '' : `    <aside class="bl-cta" aria-labelledby="cta-title">
     </aside>`}
     <p class="bl-share">Enjoyed this? <a href="${share}" target="_blank" rel="noopener">Share it on WhatsApp</a></p>
   </div>
-</article>
+</article>${p.html.includes('id="tsk-catering-reviews"') ? REVIEW_SCRIPT : ''}
+
 ${more}
 </main>
 ` + foot(p.hasVideo);
