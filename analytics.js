@@ -1,3 +1,58 @@
+/* Cookie-free visit count (GoatCounter) on the two catering pages that ChatGPT Ads link to.
+   Sets no cookies and stores nothing on the visitor's device. Sends only the page path and title,
+   the referring website's address (no path), screen size and the ad link's utm_ tags; GoatCounter
+   keeps aggregate counts. Visitors who chose "No thanks" in the cookie notice are not counted.
+   Dashboard: https://tsk-kokapet.goatcounter.com */
+(() => {
+  'use strict';
+  const ENDPOINT = 'https://tsk-kokapet.goatcounter.com/count';
+  const PAGES = ['/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'];
+  const path = location.pathname.replace(/index\.html$/, '').replace(/\/?$/, '/');
+  if (location.hostname !== 'tskthespicekitchenkokapet.in' || !PAGES.includes(path)) return;
+  if (window.tskVisitCounted || window.self !== window.top) return;
+  try {
+    if (localStorage.getItem('tsk_cookie_choice_v2') === 'denied') return;
+  } catch (_) { /* Storage unavailable: no choice recorded, so count. */ }
+  window.tskVisitCounted = true;
+  function send() {
+    const params = new URLSearchParams(location.search);
+    const tags = new URLSearchParams();
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+      const value = params.get(key);
+      if (value && /^[a-z0-9_-]{1,80}$/i.test(value)) tags.set(key, value);
+    }
+    let referrer = '';
+    try {
+      const ref = new URL(document.referrer);
+      if (/^https?:$/.test(ref.protocol) && ref.origin !== location.origin) referrer = ref.origin + '/';
+    } catch (_) { /* No referrer. */ }
+    const data = new URLSearchParams({
+      p: path,
+      t: document.title,
+      s: [screen.width, screen.height, window.devicePixelRatio || 1].join(','),
+      rnd: Math.random().toString(36).slice(2, 7)
+    });
+    if (referrer) data.set('r', referrer);
+    if (tags.toString()) data.set('q', '?' + tags.toString());
+    if (navigator.webdriver) data.set('b', '153');
+    const url = ENDPOINT + '?' + data.toString();
+    if (!(navigator.sendBeacon && navigator.sendBeacon(url))) new Image().src = url;
+  }
+  // Count only once the page is actually shown, not while a browser prerenders it in the background.
+  if (document.prerendering) {
+    document.addEventListener('prerenderingchange', send, { once: true });
+  } else if (document.visibilityState === 'hidden') {
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      document.removeEventListener('visibilitychange', onVisible);
+      send();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+  } else {
+    send();
+  }
+})();
+
 /* Optional TSK website measurement. No form values or raw destination URLs. */
 (() => {
   'use strict';
