@@ -154,3 +154,23 @@
 @media (max-width: 440px) {
   .bl-opt { display: none; }
 }
+
+
+/* Customer review slider, scoped to the small-group catering article */
+.bl-prose #tsk-catering-reviews { width: min(1460px, calc(100vw - 48px)); position: relative; left: 50%; transform: translateX(-50%); margin: 52px 0 50px; color: #321d19; font-family: Georgia, 'Times New Roman', serif; }
+.bl-prose #tsk-catering-reviews .review-eyebrow { text-align: center; text-transform: uppercase; letter-spacing: .16em; font: 600 11px Arial, sans-serif; color: #a57638; margin: 0 0 9px; }
+.bl-prose #tsk-catering-reviews h2 { text-align: center; font: 400 clamp(27px, 4vw, 36px)/1.2 var(--bl-display); color: #321d19; margin: 0 0 8px; }
+.bl-prose #tsk-catering-reviews .review-intro { text-align: center; color: #6e685f; font: 400 16px/1.6 Georgia, 'Times New Roman', serif; max-width: 650px; margin: 0 auto 26px; }
+.bl-prose #tsk-catering-reviews .review-window { overflow: hidden; }
+.bl-prose #tsk-catering-reviews .review-track { display: flex; gap: 20px; transition: transform .4s ease; will-change: transform; }
+.bl-prose #tsk-catering-reviews .review-card { background: #f7f2eb; border-radius: 21px; padding: 26px 28px 23px; flex: 0 0 calc((100% - 40px) / 3); min-height: 290px; display: flex; flex-direction: column; }
+.bl-prose #tsk-catering-reviews .review-stars { font: 400 16px Arial, sans-serif; letter-spacing: 2px; color: #a57638; margin-bottom: 14px; }
+.bl-prose #tsk-catering-reviews .review-quote { font: 400 18px/1.5 Georgia, 'Times New Roman', serif; color: #321d19; margin: 0 0 18px; flex: 1; }
+.bl-prose #tsk-catering-reviews .review-name { border-top: 1px solid #e4d9cb; padding-top: 13px; font: 400 14px Arial, sans-serif; color: #514740; }
+.bl-prose #tsk-catering-reviews .review-detail { display: block; color: #6e685f; font: 400 12px/1.5 Arial, sans-serif; margin-top: 4px; }
+.bl-prose #tsk-catering-reviews .review-controls { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 17px 0 0; }
+.bl-prose #tsk-catering-reviews .review-controls button { border: 1px solid #d8cabb; border-radius: 50%; width: 38px; height: 38px; background: #f7f2eb; color: #321d19; font-size: 20px; cursor: pointer; }
+.bl-prose #tsk-catering-reviews .review-controls button:disabled { opacity: .4; cursor: default; }
+.bl-prose #tsk-catering-reviews .review-status { min-width: 60px; text-align: center; font: 400 12px Arial, sans-serif; color: #6e685f; }
+@media (max-width: 800px) { .bl-prose #tsk-catering-reviews .review-card { flex-basis: calc((100% - 20px) / 2); padding: 23px; } .bl-prose #tsk-catering-reviews .review-quote { font-size: 17px; } }
+@media (max-width: 560px) { .bl-prose #tsk-catering-reviews { width: calc(100vw - 36px); margin: 40px 0; } .bl-prose #tsk-catering-reviews .review-card { flex-basis: 100%; min-height: 260px; padding: 23px; } .bl-prose #tsk-catering-reviews .review-quote { font-size: 18px; } }
