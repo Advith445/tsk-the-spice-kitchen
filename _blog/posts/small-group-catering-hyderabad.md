@@ -10,7 +10,7 @@ cover_alt: >-
   groups of eight.
 published: true
 ---
-<p style="font-size:14px;color:#6a5450;">We offer catering across Hyderabad for events and parties.</p>
+<p style="font-size:14px;color:#6a5450;">We offer catering across Hyderabad for events and parties.</p> <p><a href="/catering/">View catering options for your next gathering</a></p>
 
 <p><strong>Planning catering for 8-50 guests in Hyderabad?</strong> When you're planning a house gathering, pooja, birthday or office meal for 8-50 people, it helps to start with a few details: your event date, serving time, guest count, location and the kind of meal you have in mind. At <a href="https://www.google.com/maps/place/?q=place_id:ChIJvzax7L6VyzsRnm5pEhH_cTI"><strong>TSK The Spice Kitchen</strong></a> in Kokapet, our catering minimum is eight people. Send us those details and we'll discuss the menu, quantity, price and arrangements for your order.</p>
 
