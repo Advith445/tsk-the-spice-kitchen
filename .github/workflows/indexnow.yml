@@ -1,0 +1,89 @@
+name: IndexNow
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: read
+
+jobs:
+  notify:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment.environment == 'github-pages' &&
+       github.event.deployment_status.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare successful Pages deployments and notify IndexNow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request as http
+          from urllib.parse import urlsplit, unquote
+          from xml.etree import ElementTree as ET
+          from pathlib import Path
+
+          site = 'https://tskthespicekitchenkokapet.in/'
+          key = '8d74e6b21a934fc5b07d29e31c86fa52'
+          event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+          dry = os.environ['GITHUB_EVENT_NAME'] == 'workflow_dispatch'
+          api = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY']
+
+          def get(url, headers=None):
+              with http.urlopen(http.Request(url, headers=headers or {}), timeout=20) as r:
+                  return r.read()
+
+          def github(path):
+              return json.loads(get(api + path, {'Authorization': 'Bearer ' + os.environ['GH_TOKEN']}))
+
+          def report(msg):
+              print(msg)
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+                  print(msg, file=f)
+
+          deployments = github('/deployments?environment=github-pages&per_page=30')
+          successful = []
+          for d in deployments:
+              states = github('/deployments/' + str(d['id']) + '/statuses')
+              if any(s['state'] == 'success' for s in states):
+                  successful.append(d)
+              if len(successful) == 2:
+                  break
+          if len(successful) < 2:
+              raise SystemExit('Two successful Pages deployments are required')
+          current, previous = successful
+          if not dry and current['id'] != event['deployment']['id']:
+              report('Superseded deployment. No submission.')
+              raise SystemExit(0)
+          diff = github('/compare/' + previous['sha'] + '...' + current['sha'])
+          if len(diff['files']) >= 300:
+              raise SystemExit('Compare may be truncated. Review this deployment manually.')
+          changed = {f['filename'] for f in diff['files'] if f['status'] != 'removed'}
+          if get(site + key + '.txt').decode().strip() != key:
+              raise SystemExit('Public IndexNow key mismatch')
+          pages = {}
+          for loc in ET.fromstring(get(site + 'sitemap.xml')).findall('.//{*}loc'):
+              url = loc.text.strip()
+              if not url.startswith(site):
+                  continue
+              path = unquote(urlsplit(url).path[1:])
+              pages[url] = path + 'index.html' if not path or path.endswith('/') else path
+          if not pages:
+              raise SystemExit('Empty sitemap')
+          urls = sorted(url for url, path in pages.items() if path in changed)
+          report(f'Checked {len(pages)} sitemap URLs. Changed pages: {len(urls)}. Dry run: {dry}.')
+          for url in urls:
+              report('- ' + url)
+          if dry or not urls:
+              report('No notifications sent.')
+              raise SystemExit(0)
+          payload = json.dumps(dict(host=urlsplit(site).hostname, key=key, urlList=urls)).encode()
+          request = http.Request('https://api.indexnow.org/indexnow', payload, {'Content-Type': 'application/json'})
+          with http.urlopen(request, timeout=30) as response:
+              report(f'IndexNow response: HTTP {response.status}')
+              if response.status not in (200, 202):
+                  raise SystemExit('Unexpected IndexNow response')
+          PY
