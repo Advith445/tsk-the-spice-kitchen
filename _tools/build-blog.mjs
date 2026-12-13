@@ -336,7 +336,7 @@ function postPage(p, others) {
   const ld = [
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description,
-      image: p.og ? [`${SITE}${p.og}`] : undefined, datePublished: p.date, dateModified: p.date, mainEntityOfPage: url,
+      image: p.og ? [`${SITE}${p.og}`] : undefined, datePublished: p.date, dateModified: p.slug === 'vegetarian-telugu-food-kokapet' ? '2026-12-13' : p.date, mainEntityOfPage: url,
       author: { '@type': 'Organization', name: BRAND },
       publisher: { '@type': 'Organization', name: BRAND, url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/tsk-original-logo.webp` } },
     },
