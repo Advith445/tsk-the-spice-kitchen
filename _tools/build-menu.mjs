@@ -314,8 +314,8 @@ ${model.popular.map(cardHtml).join('\n')}
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(description)}">
+<title>TSK The Spice Kitchen Menu &amp; Prices | Kokapet</title>
+<meta name="description" content="Explore TSK The Spice Kitchen's menu with prices for chicken dum biryani, Telangana specialities, vegetarian dishes, starters and desserts. Order online or dine in.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#240A07">
 <link rel="canonical" href="${url}">
@@ -353,6 +353,14 @@ ${hasBlog ? '      <a class="mn-link" href="/blog/">Stories</a>\n' : ''}      <a
     <header class="mn-hero">
       <h1>TSK menu in Kokapet</h1>
       <p class="mn-lede">Explore vegetarian and non-vegetarian food at TSK The Spice Kitchen on Gandipet Main Road, Kokapet, Hyderabad. Choose from biryanis, Andhra and Telangana curries, starters, kebabs, Indo-Chinese and desserts. Open every day, 11 AM to 11 PM.</p>
+      <aside class="mn-lede" aria-label="Catering" style="margin:1em auto;padding:1em 0;border-block:1px solid currentColor">
+        <strong>Planning a party or corporate lunch?</strong>
+        <p style="margin:.45em 0">From intimate gatherings of 8 guests to celebrations for 200 or more, TSK offers catering across Hyderabad for events and parties.</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:.5em 1.25em">
+          <a style="color:inherit;text-decoration:underline;text-underline-offset:.2em" href="/blog/small-group-catering-hyderabad/">Small-party catering for 8–50 guests</a>
+          <a style="color:inherit;text-decoration:underline;text-underline-offset:.2em" href="/blog/catering-in-kokapet/">Explore catering services across Hyderabad</a>
+        </div>
+      </aside>
       <div class="mn-acts">
         <a class="mn-btn mn-btn--gold" href="${ORDER_URL}" target="_blank" rel="noopener">Order on Ownly</a>
         <a class="mn-btn mn-btn--line" href="/#reserve">Request a table</a>
