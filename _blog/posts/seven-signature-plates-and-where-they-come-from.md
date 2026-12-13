@@ -1,63 +1,11 @@
 ---
-title: Seven signature plates, and where each one comes from
-description: From Hyderabad's dum biryani to Konaseema kodi chips and Karimnagar
-  wings, here is where TSK's seven signature dishes come from.
+title: "Seven signature plates and the places behind them"
+description: "Choose among seven dishes at TSK in Kokapet, from Konaseema Kodi Chips and Hyderabad Chicken Dum Biryani to vegetarian starters and chilled Apricot Delight."
 date: 2026-11-07
 cover: /blog/media/biryani.webp
 cover_alt: Chicken dum biryani in a steel handi with a leg piece and egg, with
   raita and salan
 published: true
 ---
-Every dish on our Signatures list comes from a particular corner of Andhra Pradesh or Telangana. Here are the seven plates our guests come back for, and the place each one is from.
 
-## Hyderabad: Chicken Dum Biryani
-
-Long-grain basmati layered over marinated chicken, sealed and slow-cooked on dum. We serve it with mirchi ka salan and raita, the way Hyderabad eats it.
-
-![Chicken dum biryani in a steel handi with a leg piece and egg, with raita and salan](/blog/media/biryani.webp)
-
-## Konaseema: Kodi Chips
-
-Thin strips of chicken fried crisp and tossed with curry leaves, green chillies and roasted cashews. A favourite from the coconut country of the Godavari delta.
-
-![Konaseema kodi chips on a black tray with cashews and a carved carrot flower](/blog/media/kodi.webp)
-
-## Rayalaseema: Ragi Sangati with Naatukodi Pulusu
-
-Soft balls of finger millet and rice with a fiery country-chicken curry. Break the sangati with your fingers and dip it in the pulusu.
-
-Our [ragi sangati with natukodi pulusu guide](/blog/ragi-sangati-natukodi-pulusu-kokapet/) explains the pairing and what to ask before ordering.
-
-![Two ragi sangati balls beside a bowl of naatukodi pulusu](/blog/media/ragi.webp)
-
-## Karimnagar: Fried Wings
-
-Chicken wings in a Telangana red-chilli marinade, fried until the edges crackle.
-
-## Telangana: Golinchina Mushroom
-
-Golinchina is how Telangana pan-roasts meat with onion, chilli and garam masala. We cook mushrooms the same way, for vegetarians who like heat.
-
-![Golinchina mushroom on a black plate with onion and lemon](/blog/media/mushroom.webp)
-
-## Kokapet: Paneer Kurkure
-
-Paneer in a crunchy, spiced coating, fried golden outside and soft within. A favourite with our vegetarian guests.
-
-## Hyderabad: Apricot Delight
-
-Stewed apricot under a layer of silky cream, topped with chopped nuts and served chilled. It is the sweet way to finish a Telugu meal, in a small cup or a large one to share.
-
-![Apricot delight in a white cup on a black plate, topped with cream and chopped nuts](/blog/media/apricot.webp)
-
-## How hot will it be?
-
-Andhra food is famously hot. Tell your server, or mention it in your order, and the kitchen will make your dish mild, medium or proper Andhra hot.
-
-[See the full menu](/menu/) or order on Ownly from the buttons below.
-
-<section class="cta" style="background:#f1e8d8;border:1px solid #d9c6a7;border-radius:12px;padding:24px;margin:32px 0;"><h2>Reserve a table and get 20% off your total bill</h2><p>Book through our website and send your table request on WhatsApp to get <strong>20% off your total bill, with no minimum order</strong>. Choose your preferred day, time and guest count. Your table is booked only after our team confirms your request. For groups of 10 or more, please <a href="tel:+919949051777">call +91 99490 51777</a> to discuss seating.</p><p class="cta-action"><a href="https://tskthespicekitchenkokapet.in/#reserve" style="display:inline-block;background:#5d1607;color:#fff;padding:11px 20px;border-radius:6px;text-decoration:none;font-weight:600;">Reserve a table</a></p></section>
-
-## From the TSK team
-
-We’re the team at TSK – The Spice Kitchen in Kokapet, Hyderabad. We share notes about our menu, dining at our restaurant and arranging catering with us.
+<div class="seven-plates"><section class="quick"><h2>What should I order at TSK?</h2><dl><dt>First visit</dt><dd>Start with Kodi Chips, follow with Chicken Dum Biryani and finish with Apricot Delight.</dd><dt>Vegetarian</dt><dd>Share Paneer Kurkure and Golinchina Mushroom. Add rice and a curry from our <a href="https://tskthespicekitchenkokapet.in/menu/">full menu</a> for a complete meal.</dd><dt>For the heat</dt><dd>Try the Karimnagar Fried Wings or pair Ragi Sangati with Naatukodi Pulusu.</dd></dl></section><nav aria-label="In this guide" class="article-toc"><h2>In this guide</h2><ul><li><a href="#plate0">Chicken Dum Biryani</a></li><li><a href="#plate1">Kodi Chips</a></li><li><a href="#plate2">Ragi Sangati with Naatukodi Pulusu</a></li><li><a href="#plate3">Karimnagar Fried Wings</a></li><li><a href="#plate4">Golinchina Mushroom</a></li><li><a href="#plate5">Paneer Kurkure</a></li><li><a href="#plate6">Apricot Delight</a></li><li><a href="#questions">Before you order</a></li></ul></nav><p>These are the places we associate with the seven plates on our Signatures menu. Some names point to regional cooking traditions. Kokapet is where we serve our own take on Paneer Kurkure.</p><section class="plate"><div class="eyebrow">01   /   Hyderabad</div><h2 id="plate0">Chicken Dum Biryani</h2><p>We layer basmati rice over marinated chicken and seal the pot for a slow dum cook. Try the first spoonful on its own. Then add a little mirchi ka salan for depth or cool the next bite with raita.</p><p><a href="https://tskthespicekitchenkokapet.in/blog/chicken-biryani-kokapet-dum-boneless/">Compare dum, fry-piece and boneless biryani</a> →</p></section><section class="plate"><div class="eyebrow">02   /   Konaseema</div><h2 id="plate1">Kodi Chips</h2><p>The name gives away the texture. Thin strips of chicken turn crisp in the fryer, then we toss them with curry leaves, green chillies and roasted cashews. Order these first if you want a starter to pass around the table.</p><img alt="Kodi Chips served at TSK in Kokapet" loading="lazy" sizes="(max-width: 740px) 92vw, 712px" src="/blog/img/kodi-2d20ef79-1200.webp" srcset="/blog/img/kodi-2d20ef79-480.webp 480w, /blog/img/kodi-2d20ef79-800.webp 800w, /blog/img/kodi-2d20ef79-1200.webp 1200w"/></section><section class="plate"><div class="eyebrow">03   /   Rayalaseema</div><h2 id="plate2">Ragi Sangati with Naatukodi Pulusu</h2><p>The soft finger millet and rice give the spicy country chicken curry something to cling to. Pinch off a small piece of sangati and dip it into the pulusu. Start with a little gravy to judge the heat.</p><p><a href="https://tskthespicekitchenkokapet.in/blog/ragi-sangati-natukodi-pulusu-kokapet/">Read our guide to sangati and pulusu</a> →</p><img alt="Ragi Sangati with Naatukodi Pulusu served at TSK in Kokapet" loading="lazy" sizes="(max-width: 740px) 92vw, 712px" src="/blog/img/ragi-4066f001-1200.webp" srcset="/blog/img/ragi-4066f001-480.webp 480w, /blog/img/ragi-4066f001-800.webp 800w, /blog/img/ragi-4066f001-1200.webp 1200w"/></section><section class="plate"><div class="eyebrow">04   /   Karimnagar</div><h2 id="plate3">Karimnagar Fried Wings</h2><p>A Telangana red chilli marinade gives these wings their heat. We fry them until the edges crisp up. Choose the wings for chicken on the bone, or Kodi Chips for thin, crunchy strips.</p></section><section class="plate"><div class="eyebrow">05   /   Telangana</div><h2 id="plate4">Golinchina Mushroom</h2><p>We pan-roast mushrooms with onion, chilli and garam masala. The mushrooms pick up the spice as they cook. This is our pick for a vegetarian starter with a little heat.</p><img alt="Golinchina Mushroom served at TSK in Kokapet" loading="lazy" sizes="(max-width: 740px) 92vw, 712px" src="/blog/img/mushroom-1025192a-1200.webp" srcset="/blog/img/mushroom-1025192a-480.webp 480w, /blog/img/mushroom-1025192a-800.webp 800w, /blog/img/mushroom-1025192a-1200.webp 1200w"/></section><section class="plate"><div class="eyebrow">06   /   Kokapet</div><h2 id="plate5">Paneer Kurkure</h2><p>Break a piece open while it’s hot. Under the crisp, spiced crust, the paneer stays soft. For a vegetarian plate to share, try it alongside the pan-roasted mushrooms.</p><p><a href="https://tskthespicekitchenkokapet.in/blog/vegetarian-telugu-food-kokapet/">Explore vegetarian Telugu meal pairings</a> →</p></section><section class="plate"><div class="eyebrow">07   /   Hyderabad</div><h2 id="plate6">Apricot Delight</h2><p>Dig down through the cream to reach the stewed apricots. A spoonful with both layers and a few chopped nuts is a cool finish after the red chilli in the wings or pulusu.</p><img alt="Apricot Delight served at TSK in Kokapet" loading="lazy" sizes="(max-width: 740px) 92vw, 712px" src="/blog/img/apricot-a4f5e3e6-800.webp" srcset="/blog/img/apricot-a4f5e3e6-480.webp 480w, /blog/img/apricot-a4f5e3e6-800.webp 800w"/></section><section class="cta"><h2>Join us in Kokapet</h2><p>We’re open daily from 11 AM to 11 PM at <a href="https://www.google.com/maps/search/?api=1&amp;query=TSK+The+Spice+Kitchen+Kokapet&amp;query_place_id=ChIJvzax7L6VyzsRnm5pEhH_cTI">Raichandani Business Bay, Gandipet Main Road</a>. Planning a <a href="https://tskthespicekitchenkokapet.in/blog/family-lunch-dinner-kokapet/">family lunch or dinner</a>? For 10 or more guests, <a href="tel:+919949051777">call +91 99490 51777</a> to discuss seating.</p><p>Our website booking offer is 20% off the total bill with no minimum order. Send your date, time and guest count on WhatsApp. Your table is booked once our team confirms.</p><a class="action" href="https://tskthespicekitchenkokapet.in/#reserve">Request a table</a> <a class="action" href="https://ownly.food/app/brand/BR443647">Order on Ownly</a></section><section class="faq"><h2 id="questions">Before you order</h2><section class="faq-card"><h3>Are Kodi Chips made with potatoes?</h3><p>No. Our Konaseema Kodi Chips are thin strips of chicken fried crisp and tossed with curry leaves, green chillies and cashews.</p></section><section class="faq-card"><h3>Which signature starters are vegetarian?</h3><p>Paneer Kurkure and Golinchina Mushroom. We use a mixed kitchen, so please discuss any preparation requirements with us before ordering.</p></section><section class="faq-card"><h3>Can I ask for less spice?</h3><p>Yes. Tell us whether you prefer mild, medium or hot. We’ll let you know what we can adjust for the dishes you’ve chosen.</p></section><section class="faq-card"><h3>What comes with Chicken Dum Biryani?</h3><p>We serve it with mirchi ka salan and raita.</p></section><section class="faq-card"><h3>Can I order these dishes for a party?</h3><p>Share your date, location, guest count and dish preferences in a <a href="https://wa.me/919398693051">WhatsApp enquiry</a>. We’ll confirm availability and quantities. See our <a href="https://tskthespicekitchenkokapet.in/blog/catering-in-kokapet/">Hyderabad catering guide</a> for bookings of eight or more.</p></section></section><hr/><h2>From the TSK team</h2><p>We’re the team at TSK – The Spice Kitchen in Kokapet, Hyderabad. Tell us what you like to eat and how many people you’re ordering for. We’ll help you pick dishes to share.</p><section class="more"><h2>More from our kitchen</h2><div class="stories"><a href="https://tskthespicekitchenkokapet.in/blog/ragi-sangati-natukodi-pulusu-kokapet/"><img alt="Ragi Sangati with chicken curry" loading="lazy" sizes="330px" src="/blog/img/tsk-ragi-sangati-natukodi-pulusu-c9ce6d54-1200.webp" srcset="/blog/img/tsk-ragi-sangati-natukodi-pulusu-c9ce6d54-480.webp 480w, /blog/img/tsk-ragi-sangati-natukodi-pulusu-c9ce6d54-800.webp 800w, /blog/img/tsk-ragi-sangati-natukodi-pulusu-c9ce6d54-1200.webp 1200w"/><h3>Ragi Sangati with Natukodi Pulusu in Kokapet</h3><p>Choose between plain sangati and the country chicken pairing.</p><b>Read the story →</b></a><a href="https://tskthespicekitchenkokapet.in/blog/chicken-biryani-kokapet-dum-boneless/"><img alt="Chicken Dum Biryani" loading="lazy" sizes="330px" src="/blog/img/chicken-dum-biryani-cover-78c7dffa-1200.webp" srcset="/blog/img/chicken-dum-biryani-cover-78c7dffa-480.webp 480w, /blog/img/chicken-dum-biryani-cover-78c7dffa-800.webp 800w, /blog/img/chicken-dum-biryani-cover-78c7dffa-1200.webp 1200w"/><h3>Chicken biryani in Kokapet: dum, fry piece or boneless?</h3><p>Compare three biryanis and choose a portion for your group.</p><b>Read the story →</b></a><a href="https://tskthespicekitchenkokapet.in/blog/vegetarian-telugu-food-kokapet/"><img alt="Golinchina Mushroom" loading="lazy" sizes="330px" src="/blog/img/tsk-golinchina-mushroom-1480b4d3-1200.webp" srcset="/blog/img/tsk-golinchina-mushroom-1480b4d3-480.webp 480w, /blog/img/tsk-golinchina-mushroom-1480b4d3-800.webp 800w, /blog/img/tsk-golinchina-mushroom-1480b4d3-1200.webp 1200w"/><h3>Vegetarian Telugu food in Kokapet: what to order at TSK</h3><p>Pair gutti vankaya and tomato pappu with rice, pulao or breads.</p><b>Read the story →</b></a></div></section></div>
