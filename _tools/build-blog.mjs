@@ -486,7 +486,7 @@ updateSitemap(live);
 
 const customCateringPage = path.join(ROOT, '_blog', 'custom', 'catering-in-kokapet.html');
 if (live.some((p) => p.slug === 'catering-in-kokapet') && fs.existsSync(customCateringPage)) {
-  fs.copyFileSync(customCateringPage, path.join(OUT, 'catering-in-kokapet', 'index.html'));
+  fs.copyFileSync(customCateringPage, path.join(ROOT, 'catering', 'index.html'));
 }
 
 console.log(`Blog built: ${live.length} published post${live.length === 1 ? '' : 's'}${live.length ? ' (' + live.map((p) => p.slug).join(', ') + ')' : ''}.`);
