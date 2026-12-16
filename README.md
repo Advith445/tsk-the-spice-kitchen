@@ -41,3 +41,12 @@ A plain, fast page with every dish, option and price, built from the same "TSK W
 - **Not covered.** The built-in backup menu inside `index.html` (shown only when the sheet can't be read) is not refreshed by this job.
 - **Quiet repository.** GitHub switches scheduled runs off in a public repository after 60 days without any activity. If nothing has been saved for 45 days, the job adds an empty "Keep the 30-minute menu refresh switched on" note so the schedule keeps running.
 - **Look.** Styles are in `_tools/menu.css`, the page layout in `_tools/build-menu.mjs`. `cd _tools && npm test` runs the builder's checks. To build it yourself: `cd _tools && node build-menu.mjs` (needs internet access to Google Sheets). Running it twice gives identical files.
+
+## Catering page: /catering/
+
+One self-contained page for catering enquiries: words, styles and script are in a single HTML file, and its photos and fonts are in `assets/catering/`.
+
+- **Which file to edit.** Edit `_blog/custom/catering-in-kokapet.html`. Every blog build copies it over `catering/index.html`, so a change made only in `catering/index.html` disappears the next time a blog post is saved. Keep the two files identical.
+- **Photos.** Dishes are cut out from the restaurant's own photos and saved as `<dish>-<width>.avif` and `.webp`; names starting with `top-` are seen from above, for the guest planner. Give a new photo the same widths, then change its name in the page.
+- **The dancers.** The rings of dancers are drawn by the script at the end of the page, after the figures on the TSK logo and plates. In the planner, each dancer is one guest: the numbers are in `pr` (dancers per ring) and `count` (the total shown).
+- **Motion.** Movement stops when a section is off screen, and for visitors whose phone or computer asks for reduced motion. With scripts off, all the words, photos and buttons still show.
