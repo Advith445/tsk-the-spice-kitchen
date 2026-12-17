@@ -190,7 +190,9 @@
     settings.focus({ preventScroll: true });
   });
   const choice = read(localStorage, CHOICE);
-  notice.hidden = choice === 'granted' || choice === 'denied' || read(sessionStorage, DISMISSED) === 'yes';
+  // Keep the catering page free of an automatic popup. Cookie choices remain available in the footer.
+  const quietCateringPage = ['/catering/', '/catering/index.html'].includes(location.pathname);
+  notice.hidden = quietCateringPage || choice === 'granted' || choice === 'denied' || read(sessionStorage, DISMISSED) === 'yes';
   if (choice === 'granted') activate();
   document.addEventListener('click', e => {
     const link = e.target.closest('a[href]');
@@ -198,8 +200,9 @@
     let url;
     try { url = new URL(link.href, location.href); } catch (_) { return; }
     const area = link.closest('section,nav,footer,[id="catering"],[id="catering-popup"]');
-    const placement = area && ['top', 'menu', 'reserve', 'inside', 'visit', 'catering', 'catering-popup'].includes(area.id)
-      ? area.id : area && ['NAV', 'FOOTER'].includes(area.tagName) ? area.tagName.toLowerCase() : 'page';
+    const cateringDocument = ['/catering/', '/catering/index.html'].includes(location.pathname);
+    const placement = area && ['top', 'menu', 'reserve', 'inside', 'visit', 'catering', 'catering-popup', 'booking', 'occasions', 'plan', 'stories', 'areas', 'faqs'].includes(area.id)
+      ? area.id : area && ['NAV', 'FOOTER'].includes(area.tagName) ? area.tagName.toLowerCase() : cateringDocument ? 'catering_page' : 'page';
     // The site's smooth-scroll handler prevents the default for working menu anchors.
     if (url.origin === location.origin && (url.pathname.replace(/\/$/, '') === '/menu' || url.hash === '#menu')) {
       measure('menu_clicked', placement);
@@ -212,7 +215,7 @@
       // Article share links open WhatsApp too; they are not enquiries to TSK.
       const recipient = url.hostname === 'wa.me' ? url.pathname.replace(/^\/+|\/+$/g, '') : url.searchParams.get('phone');
       if (recipient !== '919398693051') return;
-      const cateringPage = ['/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname);
+      const cateringPage = ['/catering/', '/catering/index.html', '/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname);
       const catering = link.closest('#catering,.catering,#catering-popup') || cateringPage;
       measure(link.id === 'bookSend' ? 'reservation_request_clicked' : catering ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
       if (catering) measureOpenAICateringClick();
