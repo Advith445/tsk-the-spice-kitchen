@@ -84,7 +84,7 @@ p{text-wrap:pretty}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(78% 46% at 50% 76%,#8a2a12 0,#5d1607 34%,rgba(36,10,7,0) 74%)}
 .hero__copy{position:relative;z-index:3}
 .hero__from{color:var(--pasupu-2);font-weight:500}
-.hero h1{font-size:clamp(2.2rem,11.1vw,3.6rem);line-height:.98;margin:.28em 0 .34em;letter-spacing:-.015em}
+ .hero h1{font-size:clamp(1.85rem,9.4vw,3.6rem);line-height:.98;margin:.28em 0 .34em;letter-spacing:-.015em}
 .hero h1 span{display:block;color:var(--pasupu);white-space:nowrap}
 .hero__lede{max-width:33em;color:var(--mist)}
 .hero__go{display:flex;gap:10px;margin-top:20px}
@@ -124,7 +124,7 @@ p{text-wrap:pretty}
   .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-rows:1fr auto;min-height:min(100svh,980px);padding-inline:0}
   .hero::before{background:radial-gradient(46% 62% at 70% 60%,#8a2a12 0,#5d1607 36%,rgba(36,10,7,0) 76%)}
   .hero__copy{width:auto;margin:0 0 0 max(var(--gut),calc((100vw - 1240px)/2));align-self:center;padding-bottom:34px}
-  .hero h1{font-size:clamp(3rem,4.85vw,5.2rem);white-space:nowrap}
+  .hero h1{font-size:clamp(2.6rem,4.25vw,5.2rem);white-space:nowrap}
   .hero__lede{font-size:1.15rem}
   .table{--w:min(30vw,52svh,470px);align-self:center;margin:0 0 calc(var(--w)*.08);transform:translateX(-1%)}
   .facts{grid-column:1/-1;grid-template-columns:repeat(4,1fr);padding-inline:max(var(--gut),calc((100vw - 1240px)/2))}
@@ -419,9 +419,9 @@ html:not(.js) .tally{display:none}
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero__copy wrap">
     <p class="hero__from rise">Catering in Hyderabad, from Kokapet</p>
-    <h1 id="hero-title" class="rise" style="--d:.06s">Telugu catering <br>in Hyderabad <span>for 8–200+ guests</span></h1>
-    <p class="hero__lede rise" style="--d:.14s">Planning a team lunch, pooja or family celebration? Tell us when and where you’re gathering.</p>
-    <div class="hero__go rise" style="--d:.22s"><a class="btn btn--gold" href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20a%20catering%20quote.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Request a WhatsApp quote</a><a class="btn btn--line" href="tel:+919949051777" aria-label="Call TSK"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Call<em> TSK</em></span></a></div>
+    <h1 id="hero-title" class="rise" style="--d:.06s">Authentic Telugu <br>Catering <span>in Hyderabad</span></h1>
+    <p class="hero__lede rise" style="--d:.14s">Planning an office lunch for 20 or a wedding for 200? We cook Telangana and Andhra favourites for gatherings of 8 to 200+ across Hyderabad.</p>
+    <div class="hero__go rise" style="--d:.22s"><a class="btn btn--gold" href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20a%20catering%20quote.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Get a WhatsApp quote</a><a class="btn btn--line" href="tel:+919949051777" aria-label="Call TSK"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Call<em> TSK</em></span></a></div>
   </div>
   <div class="table floor">
     <div class="lit"></div>
@@ -483,8 +483,12 @@ html:not(.js) .tally{display:none}
 
 <section class="sec" aria-label="Planning notes">
   <div class="wrap briefs">
-    <div><h2 data-in="line"><span>Corporate lunch catering in Hyderabad</span></h2><p>Planning a team lunch in Kokapet, Financial District, Gachibowli, Nanakramguda or HITEC City? Share your office location, lunch schedule, guest count and vegetarian preferences. Ask about Chicken Dum Biryani, Karimnagar Fried Wings and Telugu vegetarian menus.</p></div>
-    <div><h2 data-in="line"><span>Bulk catering for 100, 200 or more guests</span></h2><p>For weddings, birthdays and larger celebrations, share your venue, date and expected headcount. Our team will confirm availability, menu quantities, delivery and service arrangements before quoting.</p></div>
+    <div><h2 data-in="line"><span>Corporate lunch catering in Hyderabad</span></h2><p>Planning a team lunch in Kokapet, Financial District, Gachibowli, Nanakramguda or HITEC City? Share your office location, lunch schedule, guest count and vegetarian preferences. Ask about Chicken Dum Biryani, Karimnagar Fried Wings and Telugu vegetarian menus.</p>
+      <h3 style="margin-top:1.5rem">What should I send for an office lunch quote?</h3><p>Share your office area, lunch break, team size and veg and non-veg counts. If your building has a delivery gate or a fixed handover time, include that too.</p>
+      <a class="btn btn--gold" style="margin-top:1rem" href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20a%20catering%20quote.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A">Plan a team lunch</a></div>
+    <div><h2 data-in="line"><span>Bulk catering for 100, 200 or more guests</span></h2><p>For weddings, birthdays and larger celebrations, share your venue, date and expected headcount. Our team will confirm availability, menu quantities, delivery and service arrangements before quoting.</p>
+      <h3 style="margin-top:1.5rem">How do I plan food for 200 guests?</h3><p>Tell us the venue, serving time and expected guest count. Ask us to confirm portions, delivery charges and whether serving staff or equipment can be arranged before booking.</p>
+      <a class="btn btn--gold" style="margin-top:1rem" href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20a%20catering%20quote.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A">Ask about a large event</a></div>
   </div>
   <div class="wrap"><h2>Choosing the best caterers in Hyderabad for your event</h2><p>Compare menus, guest capacity, delivery arrangements and genuine customer feedback. Ask TSK about a Telugu menu tailored to your occasion and review our previous catering experiences.</p><p><a href="/blog/small-group-catering-hyderabad/">Small-group catering for 8–50 guests</a> · <a href="/blog/catering-in-kokapet/">Catering experiences in Kokapet</a></p></div>
 </section>
@@ -507,6 +511,7 @@ html:not(.js) .tally{display:none}
     <div class="wrap">
       <div class="reel__nav"><button class="round" type="button" aria-label="Previous dishes"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button><button class="round" type="button" aria-label="More dishes"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button></div>
       <div class="also"><p><b>Also worth asking for</b><br>Bagara rice and mutton dalcha, gutti vankaya kura, pachi mirchi kaju paneer pulao</p><p>These dishes are from our restaurant menu. Our team will confirm what can be prepared for your group. <a href="/menu/">See the full menu</a></p></div>
+      <div style="margin-top:2rem;max-width:42rem"><h3>How much will my event cost?</h3><p style="margin:1rem 0">Share your guest count, event date, serving time, venue and preferred dishes. Ask us for a per-person estimate and a breakdown of delivery and service charges, if applicable.</p><a class="btn btn--gold" href="https://wa.me/919398693051?text=Hi%20TSK%20Kokapet%2C%20I%27d%20like%20an%20itemised%20catering%20quote.%0AEvent%20date%20and%20serving%20time%3A%0ANumber%20of%20guests%3A%0ADelivery%20area%3A%0AOccasion%3A%0AVeg%2Fnon-veg%20preferences%3A%0APreferred%20dishes%3A">Request an itemised quote</a></div>
     </div>
   </div>
 </section>
