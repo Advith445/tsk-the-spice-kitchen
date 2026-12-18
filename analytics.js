@@ -1,52 +1,3 @@
-/* Cookie-free count (GoatCounter) of visits that arrive from TSK's ChatGPT Ads, i.e. links tagged
-   utm_source=chatgpt. No other visit is counted. Sets no cookies and stores nothing on the visitor's
-   device. Sends only the page path and title, screen size and the ad link's utm_ tags; GoatCounter
-   keeps aggregate counts. Visitors who chose "No thanks" in the cookie notice are not counted.
-   Dashboard: https://tsk-kokapet.goatcounter.com */
-(() => {
-  'use strict';
-  const ENDPOINT = 'https://tsk-kokapet.goatcounter.com/count';
-  const params = new URLSearchParams(location.search);
-  if (location.hostname !== 'tskthespicekitchenkokapet.in') return;
-  if ((params.get('utm_source') || '').toLowerCase() !== 'chatgpt') return;
-  if (window.tskVisitCounted || window.self !== window.top) return;
-  try {
-    if (localStorage.getItem('tsk_cookie_choice_v2') === 'denied') return;
-  } catch (_) { /* Storage unavailable: no choice recorded, so count. */ }
-  window.tskVisitCounted = true;
-  const path = location.pathname.replace(/index\.html$/, '') || '/';
-  function send() {
-    const tags = new URLSearchParams();
-    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
-      const value = params.get(key);
-      if (value && /^[a-z0-9_-]{1,80}$/i.test(value)) tags.set(key, value);
-    }
-    const data = new URLSearchParams({
-      p: path,
-      t: document.title,
-      s: [screen.width, screen.height, window.devicePixelRatio || 1].join(','),
-      rnd: Math.random().toString(36).slice(2, 7)
-    });
-    data.set('q', '?' + tags.toString());
-    if (navigator.webdriver) data.set('b', '153');
-    const url = ENDPOINT + '?' + data.toString();
-    if (!(navigator.sendBeacon && navigator.sendBeacon(url))) new Image().src = url;
-  }
-  // Count only once the page is actually shown, not while a browser prerenders it in the background.
-  if (document.prerendering) {
-    document.addEventListener('prerenderingchange', send, { once: true });
-  } else if (document.visibilityState === 'hidden') {
-    const onVisible = () => {
-      if (document.visibilityState !== 'visible') return;
-      document.removeEventListener('visibilitychange', onVisible);
-      send();
-    };
-    document.addEventListener('visibilitychange', onVisible);
-  } else {
-    send();
-  }
-})();
-
 /* Optional TSK website measurement. No form values or raw destination URLs. */
 (() => {
   'use strict';
@@ -60,6 +11,8 @@
   let loaded = false;
   let pixelLoaded = false;
   let pixelPageViewed = false;
+  let scrollStarted = false;
+  let visitCounted = false;
   const read = (store, key) => { try { return store.getItem(key); } catch (_) { return null; } };
   const save = (store, key, value) => { try { store.setItem(key, value); } catch (_) { /* Optional storage unavailable. */ } };
   function cleanLocation() {
@@ -102,9 +55,69 @@
     if (!enabled || !production || typeof window.oaiq !== 'function') return;
     window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'catering_whatsapp_click' });
   }
+  function countGoatVisit() {
+    if (!enabled || !production || window.self !== window.top) return;
+    const send = () => {
+      if (!enabled || visitCounted || document.visibilityState === 'hidden' || document.prerendering) return;
+      visitCounted = true;
+      const params = new URLSearchParams(location.search);
+      const tags = new URLSearchParams();
+      for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+        const value = params.get(key);
+        if (value && /^[a-z0-9_-]{1,80}$/i.test(value)) tags.set(key, value);
+      }
+      const data = new URLSearchParams({
+        p: location.pathname.replace(/index\.html$/, '') || '/',
+        t: document.title,
+        s: [screen.width, screen.height, window.devicePixelRatio || 1].join(','),
+        rnd: Math.random().toString(36).slice(2, 7)
+      });
+      data.set('q', '?' + tags.toString());
+      if (navigator.webdriver) data.set('b', '153');
+      const url = 'https://tsk-kokapet.goatcounter.com/count?' + data.toString();
+      if (!(navigator.sendBeacon && navigator.sendBeacon(url))) new Image().src = url;
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', send, { once: true });
+    else if (document.visibilityState === 'hidden') {
+      const visible = () => {
+        if (document.visibilityState === 'hidden') return;
+        document.removeEventListener('visibilitychange', visible);
+        send();
+      };
+      document.addEventListener('visibilitychange', visible);
+    } else send();
+  }
+  function startScrollMeasurement() {
+    if (scrollStarted) return;
+    scrollStarted = true;
+    const sent = new Set();
+    let scheduled = false;
+    window.addEventListener('scroll', () => {
+      if (!enabled || scheduled) return;
+      scheduled = true;
+      window.requestAnimationFrame(() => {
+        scheduled = false;
+        if (!enabled) return;
+        const doc = document.documentElement;
+        const distance = Math.max(doc.scrollHeight, document.body.scrollHeight) - window.innerHeight;
+        if (distance <= 0) return;
+        const depth = Math.min(100, Math.max(0, window.scrollY / distance * 100));
+        for (const percent of [25, 50, 75, 90]) {
+          if (depth >= percent && !sent.has(percent)) {
+            sent.add(percent);
+            if (typeof window.gtag === 'function') window.gtag('event', 'scroll_depth', {
+              percent_scrolled: percent, page_location: cleanLocation(), transport_type: 'beacon'
+            });
+          }
+        }
+      });
+    }, { passive: true });
+  }
   function activate() {
     enabled = true;
     if (!production) return;
+    countGoatVisit();
+    startScrollMeasurement();
     if (loaded) {
       window['ga-disable-' + ID] = false;
       window.gtag('consent', 'update', { analytics_storage: 'granted' });
@@ -198,7 +211,7 @@
     let url;
     try { url = new URL(link.href, location.href); } catch (_) { return; }
     const area = link.closest('section,nav,footer,[id="catering"],[id="catering-popup"]');
-    const placement = area && ['top', 'menu', 'reserve', 'inside', 'visit', 'catering', 'catering-popup'].includes(area.id)
+    const placement = area && ['top', 'menu', 'reserve', 'inside', 'visit', 'catering', 'catering-popup', 'occasions', 'plan', 'areas'].includes(area.id)
       ? area.id : area && ['NAV', 'FOOTER'].includes(area.tagName) ? area.tagName.toLowerCase() : 'page';
     // The site's smooth-scroll handler prevents the default for working menu anchors.
     if (url.origin === location.origin && (url.pathname.replace(/\/$/, '') === '/menu' || url.hash === '#menu')) {
@@ -212,7 +225,7 @@
       // Article share links open WhatsApp too; they are not enquiries to TSK.
       const recipient = url.hostname === 'wa.me' ? url.pathname.replace(/^\/+|\/+$/g, '') : url.searchParams.get('phone');
       if (recipient !== '919398693051') return;
-      const cateringPage = ['/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname);
+      const cateringPage = ['/catering/', '/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, ''));
       const catering = link.closest('#catering,.catering,#catering-popup') || cateringPage;
       measure(link.id === 'bookSend' ? 'reservation_request_clicked' : catering ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
       if (catering) measureOpenAICateringClick();
