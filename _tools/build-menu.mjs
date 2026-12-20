@@ -269,7 +269,7 @@ ${s.dishes.map(rowHtml).join('\n')}
 function menuLd(model, url, site) {
   return {
     '@context': 'https://schema.org', '@type': 'Menu', '@id': `${url}#menu`, name: `Menu | ${BRAND}`, url, inLanguage: 'en-IN',
-    provider: { '@type': 'Restaurant', name: BRAND, url: `${site}/` },
+    provider: { '@type': 'Restaurant', '@id': `${site}/#restaurant`, name: BRAND, alternateName: 'TSK – The Spice Kitchen', url: `${site}/` },
     hasMenuSection: model.sections.map((s) => ({
       '@type': 'MenuSection', name: s.name, ...(s.desc ? { description: s.desc } : {}), url: `${url}#${s.slug}`,
       hasMenuItem: s.dishes.map((d) => ({

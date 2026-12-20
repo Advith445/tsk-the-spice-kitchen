@@ -1106,7 +1106,66 @@ textarea.input { height: auto; min-height: 92px; padding: 14px 16px; resize: ver
 }
 
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "TSK – The Spice Kitchen, Kokapet", "image": ["https://lh3.googleusercontent.com/d/1rHE_QejESsnPIUgB8b13yVacErJMbpQc=w1200", "https://tskthespicekitchenkokapet.in/assets/tsk-main-hall-880.webp", "https://tskthespicekitchenkokapet.in/assets/tsk-mural-booth-880.webp", "https://tskthespicekitchenkokapet.in/assets/tsk-storefront-880.webp"], "url": "https://tskthespicekitchenkokapet.in/", "telephone": "+91 99490 51777", "servesCuisine": ["Andhra", "Telangana", "Hyderabadi", "Biryani", "Indo-Chinese", "North Indian"], "priceRange": "₹₹", "acceptsReservations": true, "hasMenu": "https://tskthespicekitchenkokapet.in/menu/", "potentialAction": {"@type": "OrderAction", "target": "https://ownly.food/app/brand/BR443647"}, "address": {"@type": "PostalAddress", "streetAddress": "Ground Floor, Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road", "addressLocality": "Kokapet, Hyderabad", "addressRegion": "Telangana", "postalCode": "500075", "addressCountry": "IN"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "23:00"}], "sameAs": ["https://www.instagram.com/thespicekitchen.kokapet/", "https://www.swiggy.com/city/hyderabad/tsk-the-spice-kitchen-gandipet-road-kokapet-rest1292426", "https://www.zomato.com/hyderabad/tsk-the-spice-kitchen-gandipet", "https://www.eazydiner.com/hyderabad/tsk-the-spice-kitchen-kokapet-kokapet-hyderabad-712659"]}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "TSK – The Spice Kitchen, Kokapet",
+  "image": [
+    "https://lh3.googleusercontent.com/d/1rHE_QejESsnPIUgB8b13yVacErJMbpQc=w1200",
+    "https://tskthespicekitchenkokapet.in/assets/tsk-main-hall-880.webp",
+    "https://tskthespicekitchenkokapet.in/assets/tsk-mural-booth-880.webp",
+    "https://tskthespicekitchenkokapet.in/assets/tsk-storefront-880.webp"
+  ],
+  "url": "https://tskthespicekitchenkokapet.in/",
+  "telephone": "+91 99490 51777",
+  "servesCuisine": [
+    "Andhra",
+    "Telangana",
+    "Hyderabadi",
+    "Biryani",
+    "Indo-Chinese",
+    "North Indian"
+  ],
+  "priceRange": "₹₹",
+  "acceptsReservations": true,
+  "hasMenu": "https://tskthespicekitchenkokapet.in/menu/",
+  "potentialAction": {
+    "@type": "OrderAction",
+    "target": "https://ownly.food/app/brand/BR443647"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ground Floor, Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road",
+    "addressLocality": "Kokapet, Hyderabad",
+    "addressRegion": "Telangana",
+    "postalCode": "500075",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "23:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/thespicekitchen.kokapet/",
+    "https://www.swiggy.com/city/hyderabad/tsk-the-spice-kitchen-gandipet-road-kokapet-rest1292426",
+    "https://www.zomato.com/hyderabad/tsk-the-spice-kitchen-gandipet",
+    "https://www.eazydiner.com/hyderabad/tsk-the-spice-kitchen-kokapet-kokapet-hyderabad-712659"
+  ],
+  "@id": "https://tskthespicekitchenkokapet.in/#restaurant",
+  "alternateName": "TSK – The Spice Kitchen"
+}</script>
 <!-- DIWALI 2026 styles (section #diwali-preorders) -->
 
 
@@ -2280,7 +2339,7 @@ window.TSK_MAIN = () => {
       const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
       days.push({ d, i, top: i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : wd[d.getDay()], big: d.getDate(), mon: mo[d.getMonth()], long: `${['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][d.getDay()]}, ${d.getDate()} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][d.getMonth()]}` });
     }
-    $('#dates').innerHTML = days.map((x, k) => `<button type="button" class="chip chip--date" data-day="${k}" aria-pressed="false" aria-label="${x.long}"><small>${x.top}</small><b>${x.big}</b><small>${x.mon}</small></button>`).join('');
+    $('#dates').innerHTML = days.map((x, k) => `<button type="button" class="chip chip--date" data-day="${k}" aria-pressed="false" aria-label="${x.top} ${x.big} ${x.mon}, ${x.long}"><small>${x.top}</small><b>${x.big}</b><small>${x.mon}</small></button>`).join('');
   })();
   function renderSlots() {
     const now = IST(); const nowM = now.getHours() * 60 + now.getMinutes();

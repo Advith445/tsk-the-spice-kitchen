@@ -216,3 +216,10 @@ test('building twice from the same sheet gives byte-identical pages', () => {
   const ctx = { site: 'https://example.test', cssVersion: 'abc12345', year: 2026 };
   assert.equal(renderPage(build(), ctx), renderPage(build(), ctx));
 });
+
+ test('generated menu retains canonical restaurant ID', () => {
+  const html = renderPage(build(), { site: 'https://example.test' });
+  const blocks = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  assert.equal(blocks.find(x => x['@type'] === 'Menu').provider['@id'], 'https://example.test/#restaurant');
+  assert.equal(blocks.find(x => x['@type'] === 'Menu').provider.alternateName, 'TSK – The Spice Kitchen');
+});
