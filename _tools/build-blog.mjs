@@ -340,7 +340,7 @@ function postPage(p, others) {
       ...(officeLunch ? {
         inLanguage: 'en-IN', articleSection: 'Office catering',
         about: { '@type': 'Service', '@id': SITE + '/catering/#catering-service',
-          name: 'Telugu catering in Hyderabad', url: SITE + '/catering/',
+          name: 'Catering in Hyderabad', url: SITE + '/catering/',
           provider: { '@id': SITE + '/#restaurant', '@type': 'Restaurant', name: BRAND, url: SITE + '/' },
           areaServed: { '@type': 'City', name: 'Hyderabad' } }
       } : {}),
