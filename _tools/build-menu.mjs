@@ -407,7 +407,7 @@ ${hasBlog ? '        <li><a href="/blog/">From Our Kitchen</a></li>\n' : ''}    
   <div class="mn-foot__legal">
     <span>© ${year} ${esc(BRAND)}</span>
     <span>FSSAI Lic. No. 13625010001231</span>
-    <span><a href="/privacy.html">Privacy Policy</a></span>
+    <span><a href="/ai-knowledge/">Restaurant &amp; catering information</a> &middot; <a href="/privacy.html">Privacy Policy</a></span>
   </div>
 </footer>
 <script src="/analytics.js" defer></script>

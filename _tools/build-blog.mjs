@@ -307,7 +307,7 @@ const foot = (withVideo) => `<footer class="bl-foot">
   <div class="bl-foot__legal">
     <span>© ${new Date().getFullYear()} ${esc(BRAND)}</span>
     <span>FSSAI Lic. No. 13625010001231</span>
-    <span><a href="/privacy.html">Privacy Policy</a></span>
+    <span><a href="/ai-knowledge/">Restaurant &amp; catering information</a> &middot; <a href="/privacy.html">Privacy Policy</a></span>
   </div>
 </footer>
 ${withVideo ? VIDEO_SCRIPT : ''}
@@ -491,6 +491,34 @@ nextHome = fill(nextHome, 'BLOG-NAV', live.length ? '      <li><a href="/blog/">
 nextHome = fill(nextHome, 'BLOG-SHEET', live.length ? '    <li><a class="big" href="/blog/">Stories</a></li>' : '');
 if (nextHome !== indexHtml) fs.writeFileSync(path.join(ROOT, 'index.html'), nextHome);
 updateSitemap(live);
+
+// Keep both text directories and the visible guide list in sync with the
+// same publishable articles used by the sitemap, including cover checks.
+function updateDirectories(posts) {
+  const pages = [
+    ['Home', '/'], ['Catering', '/catering/'], ['Menu', '/menu/'],
+    ['Business information', '/ai-knowledge/'], ['Privacy policy', '/privacy.html'],
+    ...(posts.length ? [['Food and catering guides', '/blog/']] : [])
+  ];
+  const guides = posts.map(p => [p.title, '/blog/' + p.slug + '/']);
+  const markdown = ([title, url]) =>
+    '- [' + title.replace(/\s+/g, ' ').replace(/[\\[\]]/g, '\\$&') + '](' + SITE + url + ')';
+  const links = ['## Official pages', ...pages.map(markdown),
+    ...(guides.length ? ['', '## Supporting guides', ...guides.map(markdown)] : [])].join('\n');
+  const full = path.join(ROOT, 'llms-full.txt');
+  const facts = fs.readFileSync(full, 'utf8');
+  const start = facts.indexOf('## Official pages');
+  const end = facts.indexOf('## Business facts');
+  if (start < 0 || end <= start) throw new Error('Missing directory headings in llms-full.txt');
+  const info = path.join(ROOT, 'ai-knowledge', 'index.html');
+  const list = guides.map(([title, url]) => '  <li><a href="' + SITE + url + '">' + esc(title) + '</a></li>');
+  const html = fill(fs.readFileSync(info, 'utf8'), 'GUIDES', list.length ? ['<ul>', ...list, '</ul>'].join('\n') : '');
+  write(info, html);
+  write(full, facts.slice(0, start) + links + '\n\n' + facts.slice(end));
+  write(path.join(ROOT, 'llms.txt'), '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet offering multi-cuisine catering across Hyderabad. Catering enquiries for 8–200+ guests, subject to confirmation.\n\n' + links + '\n');
+}
+updateDirectories(live);
+
 
 // The standalone catering landing page is maintained independently.
 // Blog regeneration must never overwrite catering/index.html.
