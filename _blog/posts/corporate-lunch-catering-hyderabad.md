@@ -1,0 +1,50 @@
+---
+title: Corporate lunch catering in Hyderabad for office teams
+description: Plan a Telugu office lunch for 20, 50, 100 or 200 people with TSK Kokapet. Compare menu ideas, organise delivery and request a catering quote in Hyderabad.
+date: 2026-12-21
+cover: /blog/media/office-lunch-buffet.webp
+cover_alt: Buffet with salads, pasta and a row of covered serving dishes.
+published: true
+---
+
+<div class="office-guide">
+<p><strong>TSK – The Spice Kitchen, Kokapet</strong> takes <a href="/catering/">catering enquiries across Hyderabad</a> for groups of eight to 200 or more. For an office lunch, send your date, building address, meal counts and the time someone can receive the food.</p>
+<p>If your team breaks for lunch at 1 pm, the food may need to reach the security gate at 12.30. A colleague still has to collect it, take it upstairs and set out the dishes. That half hour is worth mentioning when you <a href="#quote">ask for a quote</a>.</p>
+<nav class="article-toc" aria-labelledby="contents-heading"><h2 id="contents-heading">In this guide</h2><ul><li><a href="#headcount">Lunch for 20, 50, 100 or 200 people</a></li><li><a href="#menu-ideas">Two Telugu lunch menus</a></li><li><a href="#delivery">Delivery to your office</a></li><li><a href="#cost">How to compare quotes</a></li><li><a href="#questions">Office catering FAQs</a></li><li><a href="#quote">Request a lunch quote</a></li></ul></nav>
+<h2 id="headcount">How much food should you order for an office lunch?</h2>
+<p>Count the people eating at each break. A team of 100 might need one buffet for everyone or two rounds of 50. The same headcount can call for different packing and serving arrangements.</p>
+<div class="bl-table"><table><caption>Planning an office lunch by group size</caption><thead><tr><th scope="col">Team</th><th scope="col">Start with</th><th scope="col">Confirm before booking</th></tr></thead><tbody>
+<tr><th scope="row">20</th><td>One shared lunch or individual meals</td><td>How much space is available in the pantry?</td></tr>
+<tr><th scope="row">50</th><td>A count for each menu choice</td><td>How will the kitchen label each option?</td></tr>
+<tr><th scope="row">100</th><td>Headcounts for each shift</td><td>Can the kitchen arrange two handovers?</td></tr>
+<tr><th scope="row">200</th><td>A floor plan and serving window</td><td>Who provides tables, utensils and staff?</td></tr>
+</tbody></table></div>
+<h2 id="menu-ideas">Two Telugu lunch menus for your team</h2>
+<h3>For a short lunch break</h3>
+<p>Offer a choice of <a href="/menu/#veg-biryani">Veg Biryani</a> and <a href="/menu/#chicken-dum-biryani">Chicken Dum Biryani</a>. With one rice dish per person, colleagues can collect their lunch quickly. Ask which sides come with each meal and whether the kitchen can pack them separately.</p>
+<h3>For a shared team meal</h3>
+<p>Consider Bagara Rice with <a href="/menu/#gutti-vankaya-kura">Gutti Vankaya Kura</a>, a stuffed brinjal curry, and a separate chicken dish. If you want a starter, ask about <a href="/menu/#karimnagar-fried-wings">Karimnagar Fried Wings</a>. These are menu ideas. Confirm availability and quantities for your date.</p>
+<section class="cta" aria-labelledby="menu-link"><h2 id="menu-link">Choose dishes for your quote</h2><p>Pick two or three favourites from the <a href="/menu/">TSK restaurant menu</a>. Share those names with your headcount so the kitchen can suggest catering portions and prices.</p><p><a href="#quote">Send your menu choices to TSK</a></p></section>
+<h2 id="delivery">Where should the delivery meet your team?</h2>
+<p>For an office in Gachibowli or the Financial District, send the campus name, tower and delivery gate along with your map pin. If visitors cannot go upstairs, arrange for a colleague to meet the delivery at reception. For a training day, check whether you can set up in the meeting room before the session ends.</p>
+<p>Our kitchen is at Ground Floor, Shop 9 &amp; 10, Raichandani Business Bay, Gandipet Main Road, Kokapet, Hyderabad 500075. <a href="https://www.google.com/maps/search/?api=1&amp;query=TSK+The+Spice+Kitchen+Kokapet&amp;query_place_id=ChIJvzax7L6VyzsRnm5pEhH_cTI">Find TSK on Google Maps</a>.</p>
+<h2 id="cost">How do you compare two catering quotes?</h2>
+<p>Give both caterers the same brief. For example, ask each to quote for 20 vegetarian and 30 non-vegetarian lunches delivered to the same building. Check whether each total includes packing, delivery, taxes and any buffet service you need.</p>
+<p>For a larger gathering, use our <a href="/blog/catering-in-kokapet/">Kokapet catering guide</a> to check what the venue provides before you pay for extra equipment.</p>
+<section aria-labelledby="questions"><h2 id="questions">Office catering FAQs</h2>
+<section class="faq-card"><h3>What is the minimum group size for office catering?</h3><p>TSK takes catering enquiries from eight guests. For a smaller team, start with the <a href="/blog/small-group-catering-hyderabad/">guide for 8 to 50 guests</a>.</p></section>
+<section class="faq-card"><h3>Can I order lunch for 20 people at the office?</h3><p>Yes. Send the date, office location and preferred dishes. Tell us whether all 20 people will eat together or whether some colleagues need their meals set aside.</p></section>
+<section class="faq-card"><h3>How much does lunch for 50 employees cost?</h3><p>The price depends on the menu, portions, delivery and service you choose. Request an itemised total for 50 guests. Divide the full amount by 50 to compare the cost per person.</p></section>
+<section class="faq-card"><h3>Can you deliver to Gachibowli or the Financial District?</h3><p>Share your building, entrance and lunch time so TSK can check the route, confirm availability for that date and quote any delivery charge.</p></section>
+<section class="faq-card"><h3>Can we order vegetarian and non-vegetarian meals together?</h3><p>Yes. Give separate counts when you enquire. If you need labelled packs or separate serving spoons, confirm those details with the kitchen before booking.</p></section>
+<section class="faq-card"><h3>How early should we book?</h3><p>Contact the kitchen once you have a date and an estimated headcount. Ask when you need to finalise quantities, especially for a large team or a lunch with two serving times.</p></section>
+<section class="faq-card"><h3>Can TSK cater for a company event with 200 guests?</h3><p>TSK accepts enquiries for 200 guests and larger events. Send the venue and serving plan so the team can confirm capacity, setup and staffing for your date.</p></section>
+<section class="faq-card"><h3>Can we arrange a recurring office lunch?</h3><p>Send the days of the week, expected numbers and preferred menu rotation. Ask the team to confirm whether it can cover that schedule and how changes to the headcount would be handled.</p></section>
+</section>
+<section class="cta catering" aria-labelledby="quote"><h2 id="quote">Plan your office lunch with TSK</h2>
+<p>Here’s an example you can adapt for your team.</p>
+<blockquote>We need lunch for 50 people in the Financial District on [date]. Could you quote for 20 vegetarian and 30 non-vegetarian meals? We can collect at reception at 12.30 pm for a 1 pm lunch. Please include packing and delivery.</blockquote>
+<p>The WhatsApp button opens a template you can fill in before sending. The team will confirm the menu, price and availability.</p>
+<div class="actions"><a class="bl-btn" href="https://wa.me/919398693051?text=Hi%20TSK%2C%20could%20you%20quote%20for%20an%20office%20lunch%3F%0ADate%3A%20%0AOffice%20and%20gate%3A%20%0AHandover%20time%3A%20%0AVegetarian%20meals%3A%20%0ANon-vegetarian%20meals%3A%20%0APreferred%20dishes%3A%20%0APlease%20include%20delivery%2C%20packing%20and%20any%20service%20charges.">Get a WhatsApp quote</a><a class="bl-btn" href="tel:+919949051777">Call TSK</a></div>
+</section>
+</div>
