@@ -1,6 +1,7 @@
 ---
 title: "Chicken starters in Kokapet: Telugu fries, majestic or kebabs?"
-description: "Choose a chicken starter at TSK in Kokapet: Telugu fries like Konaseema Kodi Chips, Hyderabad's Chicken Majestic, or kebabs from our tandoor."
+description: "Compare Chicken Majestic and Dragon Chicken prices at TSK Kokapet, then choose crisp Kodi Chips, spicy wings or a milder kebab to share."
+updated: "2026-12-24"
 date: "2026-11-21"
 cover: "/blog/media/kodi.webp"
 cover_alt: "Konaseema Kodi Chips with cashews and green chillies on a black tray at TSK, with a carved vegetable garnish."
@@ -25,6 +26,10 @@ These come from the Non-veg starters on our menu. Kodi means chicken in Telugu, 
 
 The same section also lists three vepudus: Natu Kodi Vepudu, made with country chicken (natu kodi); Pachi Mirchi Kodi Vepudu, named for green chilli (pachi mirchi); and TSK Kaju Kodi Vepudu, named for cashews (kaju). Browse them all in [our non-veg starters](https://tskthespicekitchenkokapet.in/menu/#non-veg-starters).
 
+### Chicken Majestic vs Dragon Chicken at TSK
+
+[Chicken Majestic](/menu/#chicken-majestic) costs ₹389 and [Dragon Chicken](/menu/#dragon-chicken) costs ₹429 on our December 2026 menu. Majestic costs ₹40 less. Choose it if you like fried chicken strips tossed with yoghurt, green chillies and curry leaves. For Dragon Chicken, ask our team about the sauce and heat level before ordering. The linked menu shows current prices.
+
 ### Indo-Chinese favourites: majestic, 65 and manchuria
 
 - **[Chicken Majestic](https://tskthespicekitchenkokapet.in/menu/#chicken-majestic):** strips of fried chicken tossed with yoghurt, green chillies and curry leaves. Our menu calls it a Hyderabad restaurant classic.
@@ -40,6 +45,10 @@ Our kebabs are marinated overnight and roasted in our tandoor, the clay oven.
 - **Tangdi Kebab:** chicken drumsticks marinated in yoghurt and spices, then roasted in the tandoor.
 
 The [kebab menu](https://tskthespicekitchenkokapet.in/menu/#kebabs) also lists Chicken Tikka, Pahadi Chicken Kebab and Barwan Tangdi Kebab.
+
+## Which chicken starter goes with biryani?
+
+For a milder start before spicy fry-piece biryani, try Chicken Malai Kebab. For a crisp bite alongside dum biryani, choose Kodi Chips. For a larger table, use our [family dining guide](/blog/family-lunch-dinner-kokapet/) to plan the mains and breads.
 
 ## Bone-in or boneless?
 

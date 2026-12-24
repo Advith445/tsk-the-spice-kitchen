@@ -1,6 +1,7 @@
 ---
 title: "Chicken biryani in Kokapet: dum, fry piece or boneless?"
-description: "Compare chicken dum, fry-piece and boneless biryani at TSK in Kokapet. Choose a regular or family portion for dining, delivery or a catering enquiry."
+description: "Compare bone-in dum biryani, spicy fry piece and boneless chicken at TSK Kokapet. Check menu prices and choose a regular or family portion."
+updated: "2026-12-24"
 date: "2026-11-16"
 cover: "/blog/media/chicken-dum-biryani-cover.webp"
 cover_alt: "Chicken Dum Biryani at TSK, with bone-in chicken, egg and accompaniments."
@@ -10,7 +11,7 @@ published: true
 <p style="font-size:14px;color:#6a5450;">Chicken Dum Biryani at TSK The Spice Kitchen.</p>
 <p><strong>Choosing chicken biryani in Kokapet? At TSK The Spice Kitchen, choose Chicken Dum Biryani for bone-in chicken cooked on dum, Chicken Fry Piece Biryani for spicy fried chicken pieces with biryani rice, or TSK Boneless Biryani for boneless chicken.</strong></p>
 <p>We serve all three at our restaurant on Gandipet Main Road in Kokapet, Hyderabad. Here is a guide to choosing your biryani, deciding how much to order and planning the rest of your meal.</p>
-<h2>Which chicken biryani should you choose?</h2>
+<h2>Which chicken biryani in Kokapet is best for your table?</h2><p>For a family lunch, decide whether everyone is happy with bone-in chicken before choosing a family portion. If tastes differ, order separate regular portions and share a starter. Our <a href="/blog/chicken-starters-kokapet/">chicken starter guide</a> compares crisp fries, Chicken Majestic and milder kebabs.</p>
 <div class="table-scroll" style="max-width:100%;overflow-x:auto;margin:26px 0;border:1px solid #d9c6a7;border-radius:10px;"><table style="width:100%;border-collapse:collapse;font-size:16px;line-height:1.5;min-width:550px;"><caption style="text-align:left;padding:16px;font-weight:700;background:#eee5d6;">Our three chicken biryani choices</caption><thead style="background:#f1e7d4;"><tr><th scope="col" style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Biryani</th><th scope="col" style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">What to expect</th><th scope="col" style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Choose it if you prefer</th></tr></thead><tbody>
 <tr><th scope="row" style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;"><a href="https://tskthespicekitchenkokapet.in/menu/#chicken-dum-biryani">Chicken Dum Biryani</a></th><td style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Basmati layered over marinated chicken, sealed and slow-cooked on dum. Served with raita and salan.</td><td style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Bone-in chicken in a dum-cooked biryani.</td></tr>
 <tr><th scope="row" style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;"><a href="https://tskthespicekitchenkokapet.in/menu/#chicken-fry-piece-biryani">Chicken Fry Piece Biryani</a></th><td style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Biryani rice layered with spicy fried chicken pieces.</td><td style="text-align:left;vertical-align:top;padding:14px;border-bottom:1px solid #d9c6a7;">Fried chicken pieces with your biryani rice.</td></tr>

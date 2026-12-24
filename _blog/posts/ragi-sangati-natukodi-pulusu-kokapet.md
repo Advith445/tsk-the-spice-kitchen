@@ -1,6 +1,7 @@
 ---
 title: "Ragi sangati with natukodi pulusu in Kokapet: what to order"
-description: "Explore ragi sangati with natukodi pulusu at TSK in Kokapet, Hyderabad. Learn what the dish is, how to eat it and what to ask before ordering."
+description: "Looking for ragi sangati with natukodi pulusu in Kokapet? See what comes with the country chicken curry at TSK and check the combo price before you visit."
+updated: "2026-12-24"
 date: "2026-11-11"
 cover: "/blog/media/tsk-ragi-sangati-natukodi-pulusu.webp"
 cover_alt: "Two ragi sangati balls on a black plate beside a bowl of country chicken curry at TSK."
@@ -16,7 +17,7 @@ published: true
 <p>The <a href="https://ananthapuramu.ap.gov.in/culinary-delight/ragi-mudda-ragi-sangati/">Ananthapuramu district guide</a> identifies ragi sangati, also known as ragi mudda, with Rayalaseema food. Recipes vary, so a regional description does not establish every restaurant's ingredients.</p>
 <p><strong>Natukodi pulusu</strong> is country chicken in a sour gravy, commonly made with tamarind. You may also see the name written as naatu kodi or naatukodi. Telugu recipe writer <a href="https://vismaifood.com/en/naatukodi-pulusu-country-chicken-sour-curry">Vismai Food describes this curry and its pairing with ragi sangati</a>.</p>
 <p>The two parts are eaten together: sangati provides a soft base, and pulusu adds gravy and chicken. For other regional dishes on our menu, explore <a href="https://tskthespicekitchenkokapet.in/blog/seven-signature-plates-and-where-they-come-from/">TSK's signature plates from Andhra Pradesh and Telangana</a>.</p>
-<h2 id="choose-your-order">Should you order plain sangati or the chicken combination?</h2>
+<p>For a mixed table, order the ragi sangati with natukodi pulusu for guests who want country chicken. For a vegetarian plate, order plain sangati separately and choose a curry from our <a href="/blog/vegetarian-telugu-food-kokapet/">vegetarian Telugu lunch guide</a>. Ask the team to check ingredients if you have dietary restrictions.</p><h2 id="choose-your-order">Should you order plain sangati or the chicken combination?</h2>
 <p>Choose the combination when you want sangati with country chicken curry in the same order. Choose plain sangati when you want to select an accompaniment separately. Our menu lists these as two distinct dishes.</p>
 <div class="dish-at-a-glance" style="margin-top:28px;overflow-x:auto;"><table><caption>Two ways to order sangati at TSK</caption><thead><tr><th scope="col">Menu choice</th><th scope="col">What the menu lists</th><th scope="col">Diet label</th></tr></thead><tbody><tr><th scope="row"><a href="https://tskthespicekitchenkokapet.in/menu/#ragi-sangati">Plain Ragi Sangati</a></th><td>Sangati listed separately in Pulaos &amp; rice; choose an accompaniment separately.</td><td>Vegetarian</td></tr><tr><th scope="row">Ragi Sangati with Naatukodi Pulusu</th><td>Soft balls of finger millet and rice with a fiery country chicken curry, in Combos.</td><td>Non-vegetarian</td></tr></tbody></table></div>
 <p>If you want a vegetarian meal, browse our <a href="https://tskthespicekitchenkokapet.in/menu/#veg-curries">vegetarian curries</a> and ask which pairing is available. TSK serves both vegetarian and non-vegetarian food.</p>
