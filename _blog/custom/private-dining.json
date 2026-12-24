@@ -1,0 +1,192 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Private dining in Kokapet for up to 25 guests",
+      "description": "Plan a birthday dinner, private party or corporate lunch for up to 25 at TSK in Kokapet, Hyderabad. See the room, explore the menu and check availability.",
+      "image": "COVER_URL",
+      "mainEntityOfPage": "https://tskthespicekitchenkokapet.in/blog/private-dining-kokapet/",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "Team TSK",
+        "url": "https://tskthespicekitchenkokapet.in/"
+      },
+      "about": {
+        "@type": "Place",
+        "name": "Private dining room at TSK Kokapet",
+        "maximumAttendeeCapacity": 25,
+        "containedInPlace": {
+          "@type": "Restaurant",
+          "name": "TSK – The Spice Kitchen",
+          "url": "https://tskthespicekitchenkokapet.in/",
+          "telephone": "+919949051777",
+          "address": "Ground Floor, Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road, Kokapet, Hyderabad, Telangana 500075"
+        }
+      },
+      "datePublished": "2026-12-24",
+      "publisher": {
+        "@type": "Organization",
+        "name": "TSK – The Spice Kitchen",
+        "url": "https://tskthespicekitchenkokapet.in/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://tskthespicekitchenkokapet.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "From Our Kitchen",
+          "item": "https://tskthespicekitchenkokapet.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Private dining in Kokapet for up to 25 guests",
+          "item": "https://tskthespicekitchenkokapet.in/blog/private-dining-kokapet/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many people can dine in the private room at TSK Kokapet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The room accommodates up to 25 people. Count children and adults when planning your group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I walk in to see the room before booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Ask our host when you arrive. If the room is in use, ask when you can come back to see it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reserve the private room for lunch or dinner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call +91 99490 51777 with your date, preferred time and headcount. Ask for the private room specifically and wait for the team to confirm it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a minimum group size or room charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call with your guest count and date to check whether a minimum group size, room charge or minimum spend applies. Ask for a total that includes taxes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book the room for today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call before travelling for same-day availability. The restaurant opens daily from 11 am to 11 pm, but the room may already be reserved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I host a birthday party for 20 people in Kokapet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A party of 20 fits in our private room. Share the arrival time and any cake-cutting plans when you call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we bring a cake or put up decorations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check with the team before ordering a cake or arranging decorations. Let us know what you have in mind and when you would need access to the room."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I plan a surprise dinner at TSK?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell us when the guest of honour will arrive. Ask when other guests can enter the room and agree on a contact person for the day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if we have more than 25 guests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The private room accommodates up to 25. If you have a larger group, call to discuss other arrangements or ask about catering at your venue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I take my team for a private lunch near the Financial District?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TSK is on Gandipet Main Road in Kokapet. Our private space accommodates teams of up to 25. Tell us when everyone needs to leave so we can discuss timing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a screen available for a team lunch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can request a screen. If you plan to show slides or play a video, confirm the connection and setup with us in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we order both vegetarian and non-vegetarian dishes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our menu includes both. Share the number of vegetarian and non-vegetarian diners so the team can suggest dishes and quantities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can our group choose dishes before we arrive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Browse our menu and call with your shortlist. Ask which dishes are available and whether the kitchen can take an advance order for your date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if someone has a food allergy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Speak to the team before booking. Explain the allergy and ask about ingredients and shared cooking equipment before deciding what to order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where exactly is TSK in Kokapet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Find us on the ground floor of Raichandani Business Bay, Shops 9 and 10, Gandipet Main Road, Kokapet, Hyderabad 500075."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is private dining the same as office catering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private dining takes place at our restaurant. For a meal at your office or another venue, ask our catering team about your location and guest count."
+          }
+        }
+      ]
+    }
+  ]
+}
