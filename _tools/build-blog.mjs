@@ -423,6 +423,7 @@ function guideActions(slug) {
 }
 
 function postPage(p, others) {
+  if (p.slug === 'farmhouse-catering-hyderabad') return p.body;
   if (p.slug === 'private-dining-kokapet') return privateDiningPage(p);
   const familyGuide = p.slug === 'family-lunch-dinner-kokapet' && p.html.includes('class="family-guide"');
   const editorialStyles = "<style>.opinions{background:#fff9ee;border:1px solid #dcc8a6;border-radius:16px;padding:clamp(16px,4vw,32px);margin:32px 0} .guide h2,.opinions h2{margin:0 0 12px}.guide a{display:block;padding:7px 0;text-decoration:none;color:#622512}.guide a span{display:inline-grid;place-items:center;border:1px solid #b58c51;border-radius:50%;width:26px;height:26px;font-size:14px;margin-right:12px} h2{scroll-margin-top:95px}.opinions{text-align:center}.stars{letter-spacing:3px;color:#b47916}.opinions blockquote{font:italic 20px/1.6 Georgia;margin:20px 0}.opinions small{display:block}.opinions button{border:1px solid #bf9b68;border-radius:50%;width:38px;height:38px;background:transparent;color:#611909;font-size:24px;cursor:pointer;margin:14px 8px 0} .bl-prose hr{border:none;border-top:1px solid #bea477;margin:48px 0 28px} .more{max-width:1130px;margin:55px auto;padding:0 20px}.more h2{font: bold 34px Georgia;color:#54180c}.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.stories a{color:#42190f;text-decoration:none}.stories img{width:100%;aspect-ratio:1.65;object-fit:cover;border-radius:12px;display:block;margin-bottom:16px}.stories small{letter-spacing:1px;font-size:12px}.stories h3{font:bold 23px/1.2 Georgia;margin:10px 0}.stories p{line-height:1.5}.stories b{color:#842e12}.stories a:hover h3{text-decoration:underline} @media(max-width:720px){.stories{grid-template-columns:1fr}.guide a{font-size:16px}.bl-prose{overflow-wrap:anywhere}} .article-toc{padding:20px 24px;border:1px solid var(--bl-line);border-radius:12px;background:#f3e8d6;margin:30px 0} .bl-prose .article-toc h2{font:600 18px/1.3 var(--bl-text);margin:0 0 12px} .bl-prose .article-toc ul{margin:0;padding-left:19px;columns:2;column-gap:32px} .bl-prose .article-toc li{break-inside:avoid;margin:0;padding:0;line-height:1.5;font-size:16px} .article-toc li::marker{color:var(--bl-kumkum)} .bl-prose .article-toc a{display:inline-block;padding:6px 0;color:var(--bl-kumkum);text-decoration:none;background:none;border:none} .bl-prose .article-toc a:hover,.bl-prose .article-toc a:focus-visible{text-decoration:underline} @media(max-width:760px){.bl-prose .article-toc ul{columns:1}.article-toc{padding:20px}.bl-prose .article-toc a{padding:9px 0}} :root{--bl-display:'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif;--bl-text:'Segoe UI',system-ui,sans-serif;--wine:#591e17;--hair:#dac7ac} body.bl-page{background:#fcf8ef;color:#37251e} .bl-head{text-align:center;padding:24px 0 12px}.bl-head .bl-meta{font:13px var(--bl-text);letter-spacing:.04em;text-transform:none;color:#79604e} .eyebrow{font:600 11px var(--bl-text);text-transform:uppercase;letter-spacing:.21em;color:#86592c;margin:22px auto 15px} .bl-head h1{font:400 clamp(35px,5vw,62px)/1.09 var(--bl-display);letter-spacing:-.038em;color:var(--wine);margin:0 auto 22px} .bl-head h1 em{display:block;font-weight:400;font-size:.88em;color:#80502d} .bl-head .bl-lede{font:400 clamp(17px,2vw,20px)/1.62 var(--bl-text);margin:0 auto;max-width:58ch;color:#5e473d} .bl-prose{font:400 clamp(16px,1.4vw,18px)/1.78 var(--bl-text);color:#402e26} .bl-prose h2,.more h2{font:400 clamp(28px,3.3vw,38px)/1.2 var(--bl-display);letter-spacing:-.025em;color:var(--wine);margin:44px 0 16px;text-wrap:balance} .bl-prose p a:not(.bl-btn){text-underline-offset:4px;text-decoration-color:#b68b56} .bl-prose .quick{border-block:1px solid #b38c58;padding:22px 0 12px;margin:30px 0 0} .quick h2,.opinions h2,.cta h2{margin:0 0 14px}.quick dl{display:grid;grid-template-columns:28% 1fr;margin:0} .quick dt,.quick dd{border-top:1px solid #e7dac6;margin:0;padding:13px 0;font-size:16px;line-height:1.6} .quick dt{font:italic 19px/1.45 var(--bl-display);color:#773d26;padding-right:12px} .bl-prose aside,.bl-prose .cta,.opinions{background:#f6eedf;border:1px solid var(--hair);border-radius:10px;padding:clamp(18px,4vw,32px);margin:28px 0} .bl-prose aside p:last-child,.cta p:last-child{margin-bottom:0}.bl-prose aside p:first-child{margin-top:0} .bl-prose .article-toc h2{font:600 19px/1.3 var(--bl-display);margin:0 0 12px} .opinions blockquote{font:italic clamp(19px,2vw,23px)/1.55 var(--bl-display);color:var(--wine)} .bl-prose .faq-card{border-top:1px solid var(--hair);padding:21px 0;margin:0;background:transparent} .bl-prose .faq-card h3,.stories h3{font:600 clamp(20px,2vw,23px)/1.35 var(--bl-display);color:var(--wine);margin:0 0 8px} .faq-card p{margin:0}.stories h3{margin-top:12px}.stories small{color:#785333}.stories img{border-radius:7px} .more{border-top:1px solid var(--hair);padding-bottom:28px} @media(max-width:560px){.quick dl{display:block}.quick dt{padding:13px 0 3px}.quick dd{border:0;padding:0 0 13px}.bl-head{padding-top:8px}.bl-prose .cta-action a{white-space:normal}.bl-head h1 em{margin-top:5px}} .plate{margin:38px 0;border-top:1px solid #dfcfb3;padding-top:4px}.plate h2{margin:8px 0 15px}.plate img{width:100%;height:auto;border-radius:10px;display:block}.cta .action{display:inline-block;background:#591e17;color:#fff8e9;padding:11px 17px;margin:4px 6px 4px 0;border-radius:6px;text-decoration:none}.bl-head h1{font-size:clamp(34px,5vw,59px)}</style>";
@@ -558,6 +559,12 @@ for (const p of posts) {
   if (!p.coverImg) { warn(`${p.file}: skipped because its cover photo "${p.cover}" was not found in the photo library.`); p.skip = true; continue; }
   p.cardImg = p.coverImg;
   p.og = p.coverImg.ogFile;
+  if (p.slug === 'farmhouse-catering-hyderabad') {
+    fs.mkdirSync(path.join(OUT, 'img'), {recursive:true});
+    fs.copyFileSync(path.join(MEDIA_DIR, 'tsk-farmhouse-evening.webp'), path.join(OUT, 'img', 'tsk-farmhouse-evening.webp'));
+    p.minutes = 8;
+    continue;
+  }
   if (p.slug === 'private-dining-kokapet') {
     p.platter = await processImage('/blog/media/party-platter.webp');
     if (!p.platter) throw new Error('Private dining platter missing');
@@ -576,7 +583,15 @@ for (const p of live) { if (seen.has(p.slug)) warn(`Two posts share the web addr
 
 if (live.length) {
   fs.copyFileSync(path.join(import.meta.dirname, 'blog.css'), path.join(OUT, 'blog.css'));
-  for (const p of live) write(path.join(OUT, p.slug, 'index.html'), postPage(p, live.filter((o) => o !== p).slice(0, 3)));
+  const farmhouse = live.find(p => p.slug === 'farmhouse-catering-hyderabad');
+  const related = ['private-dining-kokapet','small-group-catering-hyderabad','catering-in-kokapet'];
+  for (const p of live) {
+    let page = postPage(p, live.filter(o => o !== p).slice(0,3));
+    if (farmhouse && related.includes(p.slug) && !page.includes('/blog/farmhouse-catering-hyderabad/')) {
+      page = page.replace('</article>', '<p style="max-width:680px;margin:2rem auto;padding:1rem">Hosting at a villa? <a href="/blog/farmhouse-catering-hyderabad/">Plan farmhouse catering in Hyderabad</a> for dinner and overnight guests.</p></article>');
+    }
+    write(path.join(OUT,p.slug,'index.html'),page);
+  }
   write(path.join(OUT, 'index.html'), blogIndexPage(live));
 }
 
@@ -618,7 +633,9 @@ function updateDirectories(posts) {
   const html = fill(fs.readFileSync(info, 'utf8'), 'GUIDES', list.length ? ['<ul>', ...list, '</ul>'].join('\n') : '');
   write(info, html);
   write(full, facts.slice(0, start) + links + '\n\n' + facts.slice(end));
-  write(path.join(ROOT, 'llms.txt'), '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering enquiries for 8–200+ guests, subject to confirmation.\n\n' + links + '\n');
+  const directory = path.join(ROOT, 'llms.txt');
+  const team = fs.readFileSync(directory, 'utf8').match(/^## Team TSK on CatersNearMe\r?\n[\s\S]*/m);
+  write(directory, '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering enquiries for 8–200+ guests, subject to confirmation.\n\n' + links + (team ? '\n\n' + team[0].trimEnd() : '') + '\n');
 }
 updateDirectories(live);
 
