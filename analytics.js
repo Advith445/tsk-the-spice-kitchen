@@ -155,6 +155,11 @@
     };
     if (platform) params.platform = platform;
     window.gtag('event', name, params);
+    if (window.self === window.top && name !== 'order_platform_clicked') {
+      const data = new URLSearchParams({p: name, e: '1', t: name});
+      const endpoint = 'https://tsk-kokapet.goatcounter.com/count?' + data.toString();
+      if (!(navigator.sendBeacon && navigator.sendBeacon(endpoint))) new Image().src = endpoint;
+    }
   }
   const notice = document.createElement('aside');
   notice.id = 'tsk-cookie-notice';
@@ -227,7 +232,8 @@
       if (recipient !== '919398693051') return;
       const cateringPage = ['/catering/', '/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, ''));
       const catering = link.closest('#catering,.catering,#catering-popup') || cateringPage;
-      measure(link.id === 'bookSend' ? 'reservation_request_clicked' : catering ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
+      const quote = catering || (['/blog/corporate-lunch-catering-hyderabad/', '/blog/farmhouse-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, '')) && url.searchParams.has('text'));
+      measure(link.id === 'bookSend' ? 'reservation_request_clicked' : quote ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
       if (catering) measureOpenAICateringClick();
     } else if (['google.com', 'www.google.com', 'maps.google.com'].includes(url.hostname) && url.pathname.startsWith('/maps/dir')) {
       measure('directions_clicked', placement);
