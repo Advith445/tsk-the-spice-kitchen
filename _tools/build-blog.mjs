@@ -591,6 +591,18 @@ if (live.length) {
   const related = ['private-dining-kokapet','small-group-catering-hyderabad','catering-in-kokapet'];
   for (const p of live) {
     let page = postPage(p, live.filter(o => o !== p).slice(0,3));
+    if (p.slug === 'sankranti-catering-hyderabad') {
+      page = page.replace(/<title>[^<]*<\/title>/, '<title>Sankranti Catering in Hyderabad 2027 | TSK</title>');
+      const captions = {
+        'tsk-farmhouse-evening-': 'Biryani and grilled chicken on a poolside table at night',
+        'private-room-': 'Tables set with marigolds and burgundy napkins under pendant lights',
+        'office-lunch-buffet-': 'Buffet with salads, pasta and covered serving dishes'
+      };
+      for (const [prefix, alt] of Object.entries(captions)) {
+        page = page.replace(/<img class="bl-card__img"[^>]*>/g, img =>
+          img.includes('/blog/img/' + prefix) ? img.replace('alt=""', 'alt="' + alt + '"') : img);
+      }
+    }
     if (farmhouse && related.includes(p.slug) && !page.includes('/blog/farmhouse-catering-hyderabad/')) {
       page = page.replace('</article>', '<p style="max-width:680px;margin:2rem auto;padding:1rem">Hosting at a villa? <a href="/blog/farmhouse-catering-hyderabad/">Plan farmhouse catering in Hyderabad</a> for dinner and overnight guests.</p></article>');
     }
