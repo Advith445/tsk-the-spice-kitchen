@@ -16,11 +16,7 @@ published: true
 
 <p>We accept catering enquiries one day before an event, though three days' notice is preferred. Availability, dishes and arrangements depend on the date and order, so please wait for our team to confirm the details before making a final plan.</p>
 
-<h2>Start with your guest count and serving time</h2>
-
-<p>For a group of this size, tell us the number of guests you expect and when you would like the food served. If you already know the approximate vegetarian and non-vegetarian counts, include those too. Let us know if you are serving other food alongside the catering order.</p>
-
-<p>These details help our team discuss suitable choices and quantities with you. A restaurant menu or dish-size label does not set a catering portion, so ask us to confirm the quantities and total for your group.</p>
+<h2 id="twenty">How do I order catering for 20 people in Hyderabad?</h2><p>For a birthday lunch at home, you might need 12 vegetarian meals and 8 non-vegetarian meals. Tell us if you’re serving snacks or cake too, so we can help you plan quantities. We’ll quote for your menu, location and service needs.</p><p><a href="https://wa.me/919398693051?text=Hi%20TSK%2C%20could%20you%20quote%20for%2020%20guests%20in%20Hyderabad%3F%0ADate%20and%20time%3A%20%0AArea%3A%20%0AVegetarian%20meals%3A%20%0ANon-vegetarian%20meals%3A%20%0APlease%20confirm%20availability%20and%20any%20delivery%20or%20setup%20charges.">Ask for a quote for 20 on WhatsApp</a> · <a href="tel:+919949051777">Call TSK</a></p><p>Ordering for a team? See our <a href="/blog/corporate-lunch-catering-hyderabad/#delivery">office delivery checklist</a>.</p>
 
 <p style="padding:16px 19px;background:#fffaf1;border-left:3px solid #b38a48;border-radius:0 8px 8px 0;font-size:15px;color:#76685b;">This guide focuses on groups of 8-50. Planning for a larger gathering? Read our <a href="https://tskthespicekitchenkokapet.in/blog/catering-in-kokapet/">wider Hyderabad catering guide</a> for more event-planning details.</p>
 

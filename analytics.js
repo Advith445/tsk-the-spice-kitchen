@@ -232,7 +232,7 @@
       if (recipient !== '919398693051') return;
       const cateringPage = ['/catering/', '/blog/catering-in-kokapet/', '/blog/small-group-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, ''));
       const catering = link.closest('#catering,.catering,#catering-popup') || cateringPage;
-      const quote = catering || (['/blog/corporate-lunch-catering-hyderabad/', '/blog/farmhouse-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, '')) && url.searchParams.has('text'));
+      const quote = catering || link.hasAttribute('data-tsk-quote') || (['/blog/corporate-lunch-catering-hyderabad/', '/blog/farmhouse-catering-hyderabad/'].includes(location.pathname.replace(/index\.html$/, '')) && url.searchParams.has('text'));
       measure(link.id === 'bookSend' ? 'reservation_request_clicked' : quote ? 'catering_enquiry_clicked' : 'whatsapp_clicked', placement);
       if (catering) measureOpenAICateringClick();
     } else if (['google.com', 'www.google.com', 'maps.google.com'].includes(url.hostname) && url.pathname.startsWith('/maps/dir')) {

@@ -635,7 +635,7 @@ function updateDirectories(posts) {
   write(full, facts.slice(0, start) + links + '\n\n' + facts.slice(end));
   const directory = path.join(ROOT, 'llms.txt');
   const team = fs.readFileSync(directory, 'utf8').match(/^## Team TSK on CatersNearMe\r?\n[\s\S]*/m);
-  write(directory, '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering enquiries for 8–200+ guests, subject to confirmation.\n\n' + links + (team ? '\n\n' + team[0].trimEnd() : '') + '\n');
+  write(directory, '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering for 8–200+ guests by custom quote. Call +91 99490 51777 or WhatsApp +91 93986 93051 to confirm availability.\n\n' + links + (team ? '\n\n' + team[0].trimEnd() : '') + '\n');
 }
 updateDirectories(live);
 

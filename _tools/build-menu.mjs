@@ -315,7 +315,7 @@ ${model.popular.map(cardHtml).join('\n')}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TSK The Spice Kitchen Menu &amp; Prices | Kokapet</title>
-<meta name="description" content="Explore TSK The Spice Kitchen's menu with prices for chicken dum biryani, Telangana specialities, vegetarian dishes, starters and desserts. Order online or dine in.">
+<meta name="description" content="Browse TSK Kokapet’s menu with prices for chicken dum biryani, Telangana dishes, vegetarian starters and desserts. Order online or dine in.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#240A07">
 <link rel="canonical" href="${url}">
