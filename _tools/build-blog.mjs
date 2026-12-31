@@ -571,6 +571,10 @@ for (const p of posts) {
     continue;
   }
   const body = await renderBody(p.body);
+  if (p.slug === 'sankranti-catering-hyderabad') {
+    const part = ext => fs.readFileSync(path.join(ROOT,'_blog','custom','sankranti.'+ext),'utf8');
+    body.html = '<style>'+part('css')+'</style>'+body.html.replace('TSKQUOTEFORM',()=>part('html'))+'<script>'+part('js')+'</script>';
+  }
   p.html = body.html;
   const v = p.video ? parseVideo(p.video) : null;
   if (p.video && !v) warn(`${p.file}: the video link is not a YouTube or Instagram link, so no video was added.`);
@@ -643,3 +647,4 @@ updateDirectories(live);
 // Blog regeneration must never overwrite catering/index.html.
 
 console.log(`Blog built: ${live.length} published post${live.length === 1 ? '' : 's'}${live.length ? ' (' + live.map((p) => p.slug).join(', ') + ')' : ''}.`);
+

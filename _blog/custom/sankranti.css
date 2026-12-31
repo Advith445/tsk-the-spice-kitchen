@@ -1,0 +1,24 @@
+@font-face{font-family:'Rozha One';src:url(/assets/catering/rozha-one.woff2);font-display:swap}
+@font-face{font-family:'Hind Guntur';src:url(/assets/catering/hind-guntur-400.woff2);font-display:swap}
+@font-face{font-family:'Hind Guntur';font-weight:600;src:url(/assets/catering/hind-guntur-600.woff2);font-display:swap}
+.fest *{box-sizing:border-box}
+.fest h2,.fest h3{color:var(--bl-kumkum);text-wrap:balance}
+.fest h3,.fest>h2:first-of-type,.fest aside h2{margin-top:10px}
+.fest small{display:block;font:400 15px/1.55 var(--bl-text);color:var(--bl-ink-2)}
+.fest .tag,.fest label{display:block;color:var(--bl-kumkum);font:600 16px/1.45 var(--bl-text)}
+.fest .tag{text-transform:uppercase;letter-spacing:.105em;font-size:13px}
+.fest .dish,.fest details,.fest section:last-of-type{margin:28px 0;padding:26px 0 0;border-top:1px solid var(--bl-line)}
+.fest .dish{display:grid;grid-template-columns:36% 1fr;gap:24px;align-items:center}
+.fest .dish img{display:block;width:100%;border-radius:16px;margin:0}
+.fest .dish p{margin-bottom:8px}
+.fest #quote{scroll-margin-top:92px;border:1px solid var(--bl-pasupu);padding:clamp(16px,4vw,32px);background:#fff9ee;border-radius:20px;margin:36px 0}
+.fest .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.fest input,.fest select{display:block;width:100%;font:400 17px var(--bl-text);height:46px;padding:7px 10px;margin:4px 0 16px;border:1px solid #bda883;border-radius:9px;background:white;color:var(--bl-ink)}
+.fest .bl-btn{color:var(--bl-biyyam);background:var(--bl-kumkum);text-decoration:none;text-align:center;max-width:100%;margin:4px 0 12px}
+.fest .bl-btn:hover{background:var(--bl-kumkum-2)}
+.fest summary{cursor:pointer;color:var(--bl-kumkum);font-weight:600}
+.fest details{margin:0;padding:16px 0}
+.fest .contactbar{position:sticky;bottom:6px;z-index:3;display:flex;gap:8px;justify-content:center;align-items:center;padding:9px;background:var(--bl-raatri);border-radius:32px;margin:24px auto;max-width:420px}
+.fest .contactbar .bl-btn{margin:0;padding:9px 14px;background:var(--bl-pasupu);color:var(--bl-raatri)}
+.fest .contactbar .bl-btn:first-child{background:transparent;color:var(--bl-biyyam);border-color:var(--bl-pasupu)}
+@media(max-width:640px){.fest .fields,.fest .dish{grid-template-columns:100%;gap:0}.fest .dish img{margin-bottom:16px}.fest .contactbar .bl-btn{padding:8px 10px;font-size:15px}}
