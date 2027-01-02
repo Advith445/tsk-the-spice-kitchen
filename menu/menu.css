@@ -85,7 +85,7 @@
 .mn-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; min-width: 112px; }
 .mn-opt { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; }
 .mn-opt__name { display: inline-flex; align-items: center; gap: 7px; font-size: .92rem; color: var(--mn-ink-2); }
-.mn-opt__name small { font-size: .78rem; opacity: .85; }
+.mn-opt__name small { font-size: .78rem; }
 @media (max-width: 559px) {
   .mn-dish--multi { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .mn-dish--multi .mn-opts { max-width: 20rem; }
