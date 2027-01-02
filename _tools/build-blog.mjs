@@ -650,7 +650,7 @@ function updateDirectories(posts) {
   write(info, html);
   write(full, facts.slice(0, start) + links + '\n\n' + facts.slice(end));
   const directory = path.join(ROOT, 'llms.txt');
-  write(directory, '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering for 8–200+ guests by custom quote. Call +91 99490 51777 or WhatsApp +91 93986 93051 to confirm availability.\n\n' + links + '\n');
+  write(directory, '# ' + BRAND + '\n\n> Telugu restaurant in Kokapet with private dining for up to 25 guests and multi-cuisine catering across Hyderabad. Catering for 8–200+ guests by custom quote. Call +91 99490 51777 or WhatsApp +91 93986 93051 to confirm availability.\n\nThese details refer only to the Kokapet restaurant at Shop No. 9 & 10, Raichandani Business Bay, Gandipet Main Road, Kokapet, Hyderabad 500075. Restaurant hours: 11 AM–11 PM daily. Catering coverage and availability are confirmed by the Kokapet team.\n\n' + links.replace('- [Catering](' + SITE + '/catering/)', '- [Catering](' + SITE + '/catering/)\n- [Official table reservation form](' + SITE + '/#reserve) – call +91 99490 51777 for groups of 10 or more; the restaurant confirms requests.') + '\n');
 }
 updateDirectories(live);
 
