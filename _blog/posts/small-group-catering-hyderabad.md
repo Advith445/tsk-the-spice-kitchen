@@ -1,8 +1,8 @@
 ---
 title: "Small-Group Catering in Hyderabad: Planning for 8-50 Guests"
 description: >-
-  Planning catering for 8-50 guests in Hyderabad? See what to share with TSK
-  Kokapet about your date, menu, guest count and event location.
+  Planning catering for 8-50 guests in Hyderabad? Compare vegetarian and mixed
+  menus for 20, 25 or 30 guests and plan delivery with TSK Kokapet.
 date: 2026-12-07
 cover: /blog/media/small-group-catering-poster.png
 cover_alt: >-
@@ -20,7 +20,13 @@ published: true
 
 <p style="padding:16px 19px;background:#fffaf1;border-left:3px solid #b38a48;border-radius:0 8px 8px 0;font-size:15px;color:#76685b;">This guide focuses on groups of 8-50. Planning for a larger gathering? Read our <a href="https://tskthespicekitchenkokapet.in/blog/catering-in-kokapet/">wider Hyderabad catering guide</a> for more event-planning details.</p>
 
-<h2>Choose a meal direction, then confirm the dishes</h2>
+<h2>What could you serve for 20, 25 or 30 guests?</h2>
+<p>Use these ideas to start a conversation with the kitchen. Each menu can change with the group.</p>
+<ul>
+<li><strong>20 guests · mixed dinner.</strong> Pair Pahadi Chicken Kebab and Baby Corn 65 with Chicken Dum Biryani, Veg Pulav and Kadai Paneer. Tell us how many guests want each rice dish.</li>
+<li><strong>25 guests · vegetarian lunch.</strong> Try Baby Corn Manchurian, then serve Veg Pulav alongside plain rice, Mango Dal and Vankaya Masala. Ask about Poornalu for dessert.</li>
+<li><strong>30 guests · home delivery.</strong> For a mixed group, consider Karimnagar Fried Wings, Paneer Butter Masala, naan and Boneless Chicken Biryani. For a vegetarian lunch, try Veg Biryani, Palak Dal, rice and Gutti Vankaya Fry.</li>
+</ul>
 
 <p>Our catering choices include biryanis, pulaos, kebabs and Telugu specials. Vegetarian and non-vegetarian choices are available. You can use <a href="https://tskthespicekitchenkokapet.in/menu/">our current restaurant menu</a> to identify dishes you would like to ask about; it is a starting point for the conversation, not a fixed catering package or price list.</p>
 
